@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-11-19T07:05:04.984Z",
+  "analyzer": "constraintAnalyzer",
+  "pages": {
+    "login": {
+      "dark": {
+        "output": "Constraint-Analysis/login-dark/constraint-analysis.json",
+        "structural": 91,
+        "functional": 34,
+        "alignment": 109,
+        "spacing": 64,
+        "sizing": 92,
+        "positioning": 92,
+        "themeSpecific": 14,
+        "responsiveCandidates": 30,
+        "totalConstraints": 526,
+        "inferredIntentionCount": 34,
+        "elementCount": 92
+      },
+      "light": {
+        "output": "Constraint-Analysis/login-light/constraint-analysis.json",
+        "structural": 91,
+        "functional": 34,
+        "alignment": 110,
+        "spacing": 65,
+        "sizing": 92,
+        "positioning": 92,
+        "themeSpecific": 14,
+        "responsiveCandidates": 30,
+        "totalConstraints": 528,
+        "inferredIntentionCount": 34,
+        "elementCount": 92
+      }
+    },
+    "signup": {
+      "dark": {
+        "output": "Constraint-Analysis/signup-dark/constraint-analysis.json",
+        "structural": 99,
+        "functional": 57,
+        "alignment": 100,
+        "spacing": 54,
+        "sizing": 100,
+        "positioning": 100,
+        "themeSpecific": 33,
+        "responsiveCandidates": 35,
+        "totalConstraints": 578,
+        "inferredIntentionCount": 57,
+        "elementCount": 100
+      },
+      "light": {
+        "output": "Constraint-Analysis/signup-light/constraint-analysis.json",
+        "structural": 99,
+        "functional": 57,
+        "alignment": 100,
+        "spacing": 54,
+        "sizing": 100,
+        "positioning": 100,
+        "themeSpecific": 33,
+        "responsiveCandidates": 35,
+        "totalConstraints": 578,
+        "inferredIntentionCount": 57,
+        "elementCount": 100
+      }
+    }
+  },
+  "totals": {
+    "reportsGenerated": 4,
+    "constraints": 2210,
+    "inferredIntentions": 182
+  },
+  "warnings": [
+    "Responsive behaviour remains unverified until additional viewport testing is completed."
+  ]
+}

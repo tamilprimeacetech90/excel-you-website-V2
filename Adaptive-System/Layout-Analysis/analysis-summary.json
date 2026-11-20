@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-11-18T10:33:01.226Z",
+  "configurations": [
+    {
+      "pageId": "login",
+      "theme": "dark",
+      "themeApplied": true,
+      "elements": 92,
+      "visibleElements": 70,
+      "runtimeErrors": 0,
+      "httpErrors": 0
+    },
+    {
+      "pageId": "login",
+      "theme": "light",
+      "themeApplied": true,
+      "elements": 92,
+      "visibleElements": 70,
+      "runtimeErrors": 0,
+      "httpErrors": 0
+    },
+    {
+      "pageId": "signup",
+      "theme": "dark",
+      "themeApplied": true,
+      "elements": 100,
+      "visibleElements": 77,
+      "runtimeErrors": 0,
+      "httpErrors": 0
+    },
+    {
+      "pageId": "signup",
+      "theme": "light",
+      "themeApplied": true,
+      "elements": 100,
+      "visibleElements": 77,
+      "runtimeErrors": 0,
+      "httpErrors": 0
+    }
+  ]
+}

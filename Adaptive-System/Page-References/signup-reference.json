@@ -1,0 +1,21 @@
+
+{
+    "pageId": "signup",
+    "pageRoute": "/newstudentsignupform.html",
+    "sourceHtml": "public/newstudentsignupform.html",
+    "screenshots": {
+        "dark": "Reference-Screenshots/Signup/signup-dark-master.png",
+        "light": "Reference-Screenshots/Signup/signup-light-master.png"
+    },
+    "masterViewport": {
+        "width": 1372,
+        "height": 770,
+        "browserZoomPercent": 100,
+        "devicePixelRatio": 1.05,
+        "captureScope": "website-only"
+    },
+    "cssDiscovery": {
+        "enabled": true,
+        "strategy": "automatic"
+    }
+}

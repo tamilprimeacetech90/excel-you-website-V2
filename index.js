@@ -31,6 +31,7 @@ const subjectRoutes = require("./routes/subjectRoutes");
 const studentRoute = require("./routes/studentRoute");
 const authRoutes = require("./routes/authRoutes");
 const passwordResetRoute = require("./routes/passwordResetRoute");
+const adaptiveRoutes = require("./routes/adaptiveRoutes");
 
 
 const app = express();
@@ -153,6 +154,14 @@ app.use(
 
 
 
+// =====================
+// ADAPTIVE LAYOUT ROUTES
+// =====================
+
+app.use(
+    "/api/adaptive",
+    adaptiveRoutes
+);
 
 
 // =====================

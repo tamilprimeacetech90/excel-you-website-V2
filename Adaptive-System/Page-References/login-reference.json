@@ -1,0 +1,20 @@
+﻿{
+    "pageId": "login",
+    "pageRoute": "/student-login.html",
+    "sourceHtml": "public/student-login.html",
+    "screenshots": {
+        "dark": "Reference-Screenshots/Login/login-dark-master.png",
+        "light": "Reference-Screenshots/Login/login-light-master.png"
+    },
+    "masterViewport": {
+        "width": 1372,
+        "height": 770,
+        "browserZoomPercent": 100,
+        "devicePixelRatio": 1.05,
+        "captureScope": "website-only"
+    },
+    "cssDiscovery": {
+        "enabled": true,
+        "strategy": "automatic"
+    }
+}

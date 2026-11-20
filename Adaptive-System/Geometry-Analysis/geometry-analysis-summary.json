@@ -1,0 +1,170 @@
+{
+  "generatedAt": "2026-11-18T10:34:34.439Z",
+  "processedFolders": 4,
+  "successfulFolders": 4,
+  "failedFolders": 0,
+  "results": [
+    {
+      "folder": "login-dark",
+      "outputFile": "E:\\excel you\\server\\Adaptive-System\\Geometry-Analysis\\login-dark\\geometry-analysis.json",
+      "summary": {
+        "totalElements": 92,
+        "visibleElements": 70,
+        "renderableElements": 70,
+        "hiddenElements": 22,
+        "elementsByClassification": {
+          "page-root": 1,
+          "non-visual": 17,
+          "page-body": 1,
+          "viewport-positioned": 4,
+          "flex-container": 17,
+          "text-content": 13,
+          "media": 6,
+          "interactive": 16,
+          "grid-container": 1,
+          "layout-container": 3,
+          "positioned-element": 11,
+          "content-element": 2
+        },
+        "elementsByLayoutMode": {
+          "normal-flow": 34,
+          "not-rendered": 20,
+          "flexbox": 19,
+          "fixed-positioning": 4,
+          "grid": 1,
+          "relative-positioning": 10,
+          "absolute-positioning": 4
+        },
+        "siblingRelationshipCount": 83,
+        "relationshipTypes": {
+          "overlap": 19,
+          "vertical-neighbors": 2,
+          "same-column": 41,
+          "same-row": 19,
+          "horizontal-neighbors": 2
+        }
+      }
+    },
+    {
+      "folder": "login-light",
+      "outputFile": "E:\\excel you\\server\\Adaptive-System\\Geometry-Analysis\\login-light\\geometry-analysis.json",
+      "summary": {
+        "totalElements": 92,
+        "visibleElements": 70,
+        "renderableElements": 70,
+        "hiddenElements": 22,
+        "elementsByClassification": {
+          "page-root": 1,
+          "non-visual": 17,
+          "page-body": 1,
+          "viewport-positioned": 4,
+          "flex-container": 17,
+          "text-content": 13,
+          "media": 6,
+          "interactive": 16,
+          "grid-container": 1,
+          "layout-container": 3,
+          "positioned-element": 11,
+          "content-element": 2
+        },
+        "elementsByLayoutMode": {
+          "normal-flow": 34,
+          "not-rendered": 20,
+          "flexbox": 19,
+          "fixed-positioning": 4,
+          "grid": 1,
+          "relative-positioning": 10,
+          "absolute-positioning": 4
+        },
+        "siblingRelationshipCount": 83,
+        "relationshipTypes": {
+          "overlap": 18,
+          "vertical-neighbors": 2,
+          "same-column": 41,
+          "same-row": 19,
+          "horizontal-neighbors": 3
+        }
+      }
+    },
+    {
+      "folder": "signup-dark",
+      "outputFile": "E:\\excel you\\server\\Adaptive-System\\Geometry-Analysis\\signup-dark\\geometry-analysis.json",
+      "summary": {
+        "totalElements": 100,
+        "visibleElements": 77,
+        "renderableElements": 77,
+        "hiddenElements": 23,
+        "elementsByClassification": {
+          "page-root": 1,
+          "non-visual": 13,
+          "page-body": 1,
+          "viewport-positioned": 1,
+          "flex-container": 20,
+          "text-content": 17,
+          "media": 9,
+          "interactive": 14,
+          "grid-container": 2,
+          "positioned-element": 8,
+          "layout-container": 5,
+          "content-element": 9
+        },
+        "elementsByLayoutMode": {
+          "normal-flow": 45,
+          "not-rendered": 13,
+          "fixed-positioning": 2,
+          "flexbox": 19,
+          "grid": 2,
+          "relative-positioning": 11,
+          "absolute-positioning": 8
+        },
+        "siblingRelationshipCount": 65,
+        "relationshipTypes": {
+          "overlap": 11,
+          "same-column": 38,
+          "same-row": 11,
+          "horizontal-neighbors": 5
+        }
+      }
+    },
+    {
+      "folder": "signup-light",
+      "outputFile": "E:\\excel you\\server\\Adaptive-System\\Geometry-Analysis\\signup-light\\geometry-analysis.json",
+      "summary": {
+        "totalElements": 100,
+        "visibleElements": 77,
+        "renderableElements": 77,
+        "hiddenElements": 23,
+        "elementsByClassification": {
+          "page-root": 1,
+          "non-visual": 13,
+          "page-body": 1,
+          "viewport-positioned": 1,
+          "flex-container": 20,
+          "text-content": 17,
+          "media": 9,
+          "interactive": 14,
+          "grid-container": 2,
+          "positioned-element": 8,
+          "layout-container": 5,
+          "content-element": 9
+        },
+        "elementsByLayoutMode": {
+          "normal-flow": 45,
+          "not-rendered": 13,
+          "fixed-positioning": 2,
+          "flexbox": 19,
+          "grid": 2,
+          "relative-positioning": 11,
+          "absolute-positioning": 8
+        },
+        "siblingRelationshipCount": 65,
+        "relationshipTypes": {
+          "overlap": 11,
+          "same-column": 38,
+          "same-row": 11,
+          "horizontal-neighbors": 5
+        }
+      }
+    }
+  ]
+}

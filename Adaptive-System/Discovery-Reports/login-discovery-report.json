@@ -1,0 +1,120 @@
+{
+  "generatedAt": "2026-11-15T08:14:14.426Z",
+  "generator": "EXCEL YOU HTML-CSS Discovery Engine",
+  "generatorVersion": "1.0",
+  "success": true,
+  "page": {
+    "pageId": "login",
+    "pageRoute": "/student-login.html",
+    "sourceHtml": "public/student-login.html"
+  },
+  "masterViewport": {
+    "width": 1372,
+    "height": 770,
+    "browserZoomPercent": 100,
+    "devicePixelRatio": 1.05,
+    "captureScope": "website-only"
+  },
+  "summary": {
+    "linkedStylesheetCount": 6,
+    "localStylesheetCount": 4,
+    "loadedStylesheetCount": 4,
+    "externalStylesheetCount": 2,
+    "inlineStyleBlockCount": 0,
+    "inlineStyleAttributeCount": 2,
+    "scriptReferenceCount": 4,
+    "totalCssRules": 477,
+    "totalSelectors": 564,
+    "totalMediaQueries": 35
+  },
+  "localStylesheets": [
+    {
+      "href": "/student/css/student-login.css",
+      "status": "loaded",
+      "discoveredVia": [
+        "html-link"
+      ],
+      "importedBy": [],
+      "imports": [],
+      "statistics": {
+        "ruleCount": 251,
+        "selectorCount": 298,
+        "declarationCount": 956,
+        "mediaQueryCount": 24
+      }
+    },
+    {
+      "href": "/student/css/login-light.css",
+      "status": "loaded",
+      "discoveredVia": [
+        "html-link"
+      ],
+      "importedBy": [],
+      "imports": [],
+      "statistics": {
+        "ruleCount": 180,
+        "selectorCount": 216,
+        "declarationCount": 614,
+        "mediaQueryCount": 9
+      }
+    },
+    {
+      "href": "/student/css/CENTER-HOLOGRAM.CSS",
+      "status": "loaded",
+      "discoveredVia": [
+        "html-link"
+      ],
+      "importedBy": [],
+      "imports": [],
+      "statistics": {
+        "ruleCount": 3,
+        "selectorCount": 3,
+        "declarationCount": 13,
+        "mediaQueryCount": 0
+      }
+    },
+    {
+      "href": "/student/css/forgot-password.css",
+      "status": "loaded",
+      "discoveredVia": [
+        "html-link"
+      ],
+      "importedBy": [],
+      "imports": [],
+      "statistics": {
+        "ruleCount": 43,
+        "selectorCount": 47,
+        "declarationCount": 168,
+        "mediaQueryCount": 2
+      }
+    }
+  ],
+  "externalStylesheets": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap",
+      "discoveredFrom": [
+        {
+          "type": "html-link",
+          "importedBy": null
+        }
+      ]
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css",
+      "discoveredFrom": [
+        {
+          "type": "html-link",
+          "importedBy": null
+        }
+      ]
+    }
+  ],
+  "inlineStyles": [],
+  "scripts": [
+    "/student/js/theme.js",
+    "/student/js/student-login.js",
+    "/student/js/student-login-center.js",
+    "/student/js/forgot-password.js"
+  ],
+  "warnings": []
+}

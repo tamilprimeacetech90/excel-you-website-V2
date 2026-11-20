@@ -1,0 +1,103 @@
+{
+  "generatedAt": "2026-11-15T08:14:14.467Z",
+  "generator": "EXCEL YOU HTML-CSS Discovery Engine",
+  "generatorVersion": "1.0",
+  "success": true,
+  "page": {
+    "pageId": "signup",
+    "pageRoute": "/newstudentsignupform.html",
+    "sourceHtml": "public/newstudentsignupform.html"
+  },
+  "masterViewport": {
+    "width": 1372,
+    "height": 770,
+    "browserZoomPercent": 100,
+    "devicePixelRatio": 1.05,
+    "captureScope": "website-only"
+  },
+  "summary": {
+    "linkedStylesheetCount": 5,
+    "localStylesheetCount": 3,
+    "loadedStylesheetCount": 3,
+    "externalStylesheetCount": 2,
+    "inlineStyleBlockCount": 0,
+    "inlineStyleAttributeCount": 0,
+    "scriptReferenceCount": 2,
+    "totalCssRules": 206,
+    "totalSelectors": 227,
+    "totalMediaQueries": 19
+  },
+  "localStylesheets": [
+    {
+      "href": "/student/css/newstudentsignupform.css",
+      "status": "loaded",
+      "discoveredVia": [
+        "html-link"
+      ],
+      "importedBy": [],
+      "imports": [],
+      "statistics": {
+        "ruleCount": 149,
+        "selectorCount": 167,
+        "declarationCount": 576,
+        "mediaQueryCount": 16
+      }
+    },
+    {
+      "href": "/student/css/signup-light.css",
+      "status": "loaded",
+      "discoveredVia": [
+        "html-link"
+      ],
+      "importedBy": [],
+      "imports": [],
+      "statistics": {
+        "ruleCount": 31,
+        "selectorCount": 33,
+        "declarationCount": 104,
+        "mediaQueryCount": 0
+      }
+    },
+    {
+      "href": "/student/css/signup-popup.css",
+      "status": "loaded",
+      "discoveredVia": [
+        "html-link"
+      ],
+      "importedBy": [],
+      "imports": [],
+      "statistics": {
+        "ruleCount": 26,
+        "selectorCount": 27,
+        "declarationCount": 107,
+        "mediaQueryCount": 3
+      }
+    }
+  ],
+  "externalStylesheets": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap",
+      "discoveredFrom": [
+        {
+          "type": "html-link",
+          "importedBy": null
+        }
+      ]
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css",
+      "discoveredFrom": [
+        {
+          "type": "html-link",
+          "importedBy": null
+        }
+      ]
+    }
+  ],
+  "inlineStyles": [],
+  "scripts": [
+    "/student/js/newstudentsignupform.js",
+    "/student/js/signup-popup.js"
+  ],
+  "warnings": []
+}

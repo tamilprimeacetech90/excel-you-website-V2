@@ -1,0 +1,3884 @@
+{
+  "pageId": "login",
+  "theme": "light",
+  "generatedAt": "2026-11-19T06:59:37.499Z",
+  "source": {
+    "report": "Geometry-Analysis/login-light/geometry-analysis.json",
+    "elementCount": 92
+  },
+  "summary": {
+    "elementCount": 92,
+    "functionalGroupCount": 34,
+    "parentChildRelationshipCount": 91,
+    "formDependencyCount": 5,
+    "geometricRelationshipCount": 65,
+    "layoutDependencyCount": 20,
+    "totalRelationshipCount": 181
+  },
+  "functionalGroups": [
+    {
+      "groupId": "top-navigation-bar-17",
+      "type": "top-navigation-bar",
+      "name": ".topbar",
+      "rootSelector": "html > body > header.topbar",
+      "parentSelector": "html > body",
+      "memberCount": 10,
+      "members": [
+        "html > body > header.topbar",
+        "html > body > header.topbar > a",
+        "img#siteLogo",
+        "html > body > header.topbar > nav.nav-links",
+        "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+        "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+        "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)",
+        "html > body > header.topbar > div.topbar-right",
+        "html > body > header.topbar > div.topbar-right > a.signup-btn",
+        "button#themeBtn"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "media-19",
+      "type": "media",
+      "name": "#siteLogo",
+      "rootSelector": "img#siteLogo",
+      "parentSelector": "html > body > header.topbar > a",
+      "memberCount": 1,
+      "members": [
+        "img#siteLogo"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "navigation-20",
+      "type": "navigation",
+      "name": ".nav-links",
+      "rootSelector": "html > body > header.topbar > nav.nav-links",
+      "parentSelector": "html > body > header.topbar",
+      "memberCount": 4,
+      "members": [
+        "html > body > header.topbar > nav.nav-links",
+        "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+        "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+        "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "main-page-layout-27",
+      "type": "main-page-layout",
+      "name": ".login-wrapper",
+      "rootSelector": "html > body > main.login-wrapper",
+      "parentSelector": "html > body",
+      "memberCount": 58,
+      "members": [
+        "html > body > main.login-wrapper",
+        "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+        "html > body > main.login-wrapper > section.login-left:nth-of-type(1) > div.feature-carousel",
+        "article#featureCard",
+        "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__eyebrow:nth-of-type(1)",
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span.feature-card__counter-current:nth-of-type(1)",
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span:nth-of-type(2)",
+        "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "img#featureIcon",
+        "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "h2#featureTitle",
+        "p#featureSubtitle",
+        "div#featureMainStat",
+        "div#featureProgress",
+        "span#featureProgressFill",
+        "p#featureSupport",
+        "div#featureVisual",
+        "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "button#featurePrev",
+        "div#featureDots",
+        "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "button#featureNext",
+        "html > body > main.login-wrapper > div.login-center",
+        "video#robotVideo",
+        "canvas#robotCanvas",
+        "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+        "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > h2.login-title",
+        "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > p.login-subtitle",
+        "form#loginForm",
+        "form#loginForm > div.input-group:nth-of-type(1)",
+        "input#email",
+        "form#loginForm > div.input-group:nth-of-type(1) > label",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "input#password",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle > i.fa-regular.fa-eye",
+        "form#loginForm > div.remember-row:nth-of-type(3)",
+        "form#loginForm > div.remember-row:nth-of-type(3) > label",
+        "input#rememberMe",
+        "a#forgotPasswordLink",
+        "form#loginForm > button.login-btn",
+        "form#loginForm > div.social-divider:nth-of-type(4)",
+        "form#loginForm > div.social-divider:nth-of-type(4) > span",
+        "form#loginForm > div.social-login:nth-of-type(5)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon",
+        "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "form#loginForm > div.bottom-text:nth-of-type(6) > a"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "feature-card-30",
+      "type": "feature-card",
+      "name": "#featureCard",
+      "rootSelector": "article#featureCard",
+      "parentSelector": "html > body > main.login-wrapper > section.login-left:nth-of-type(1) > div.feature-carousel",
+      "memberCount": 25,
+      "members": [
+        "article#featureCard",
+        "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__eyebrow:nth-of-type(1)",
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span.feature-card__counter-current:nth-of-type(1)",
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span:nth-of-type(2)",
+        "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "img#featureIcon",
+        "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "h2#featureTitle",
+        "p#featureSubtitle",
+        "div#featureMainStat",
+        "div#featureProgress",
+        "span#featureProgressFill",
+        "p#featureSupport",
+        "div#featureVisual",
+        "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "button#featurePrev",
+        "div#featureDots",
+        "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "button#featureNext"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "text-content-34",
+      "type": "text-content",
+      "name": ".feature-card__counter-current",
+      "rootSelector": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span.feature-card__counter-current:nth-of-type(1)",
+      "parentSelector": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+      "memberCount": 1,
+      "members": [
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span.feature-card__counter-current:nth-of-type(1)"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "text-content-35",
+      "type": "text-content",
+      "name": "span",
+      "rootSelector": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span:nth-of-type(2)",
+      "parentSelector": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+      "memberCount": 1,
+      "members": [
+        "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span:nth-of-type(2)"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "media-38",
+      "type": "media",
+      "name": "#featureIcon",
+      "rootSelector": "img#featureIcon",
+      "parentSelector": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+      "memberCount": 1,
+      "members": [
+        "img#featureIcon"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "text-content-40",
+      "type": "text-content",
+      "name": "#featureTitle",
+      "rootSelector": "h2#featureTitle",
+      "parentSelector": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+      "memberCount": 1,
+      "members": [
+        "h2#featureTitle"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "text-content-41",
+      "type": "text-content",
+      "name": "#featureSubtitle",
+      "rootSelector": "p#featureSubtitle",
+      "parentSelector": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+      "memberCount": 1,
+      "members": [
+        "p#featureSubtitle"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "text-content-44",
+      "type": "text-content",
+      "name": "#featureProgressFill",
+      "rootSelector": "span#featureProgressFill",
+      "parentSelector": "div#featureProgress",
+      "memberCount": 1,
+      "members": [
+        "span#featureProgressFill"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "text-content-45",
+      "type": "text-content",
+      "name": "#featureSupport",
+      "rootSelector": "p#featureSupport",
+      "parentSelector": "article#featureCard",
+      "memberCount": 1,
+      "members": [
+        "p#featureSupport"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "media-56",
+      "type": "media",
+      "name": "#robotVideo",
+      "rootSelector": "video#robotVideo",
+      "parentSelector": "html > body > main.login-wrapper > div.login-center",
+      "memberCount": 1,
+      "members": [
+        "video#robotVideo"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "text-content-60",
+      "type": "text-content",
+      "name": ".login-title",
+      "rootSelector": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > h2.login-title",
+      "parentSelector": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+      "memberCount": 1,
+      "members": [
+        "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > h2.login-title"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "text-content-61",
+      "type": "text-content",
+      "name": ".login-subtitle",
+      "rootSelector": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > p.login-subtitle",
+      "parentSelector": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+      "memberCount": 1,
+      "members": [
+        "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > p.login-subtitle"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "form-62",
+      "type": "form",
+      "name": "#loginForm",
+      "rootSelector": "form#loginForm",
+      "parentSelector": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+      "memberCount": 23,
+      "members": [
+        "form#loginForm",
+        "form#loginForm > div.input-group:nth-of-type(1)",
+        "input#email",
+        "form#loginForm > div.input-group:nth-of-type(1) > label",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "input#password",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle > i.fa-regular.fa-eye",
+        "form#loginForm > div.remember-row:nth-of-type(3)",
+        "form#loginForm > div.remember-row:nth-of-type(3) > label",
+        "input#rememberMe",
+        "a#forgotPasswordLink",
+        "form#loginForm > button.login-btn",
+        "form#loginForm > div.social-divider:nth-of-type(4)",
+        "form#loginForm > div.social-divider:nth-of-type(4) > span",
+        "form#loginForm > div.social-login:nth-of-type(5)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon",
+        "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "form#loginForm > div.bottom-text:nth-of-type(6) > a"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "form-field-group-63",
+      "type": "form-field-group",
+      "name": ".input-group",
+      "rootSelector": "form#loginForm > div.input-group:nth-of-type(1)",
+      "parentSelector": "form#loginForm",
+      "memberCount": 3,
+      "members": [
+        "form#loginForm > div.input-group:nth-of-type(1)",
+        "input#email",
+        "form#loginForm > div.input-group:nth-of-type(1) > label"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "form-input-64",
+      "type": "form-input",
+      "name": "#email",
+      "rootSelector": "input#email",
+      "parentSelector": "form#loginForm > div.input-group:nth-of-type(1)",
+      "memberCount": 1,
+      "members": [
+        "input#email"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "form-label-65",
+      "type": "form-label",
+      "name": "label",
+      "rootSelector": "form#loginForm > div.input-group:nth-of-type(1) > label",
+      "parentSelector": "form#loginForm > div.input-group:nth-of-type(1)",
+      "memberCount": 1,
+      "members": [
+        "form#loginForm > div.input-group:nth-of-type(1) > label"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "password-field-group-66",
+      "type": "password-field-group",
+      "name": ".input-group.password-wrapper",
+      "rootSelector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+      "parentSelector": "form#loginForm",
+      "memberCount": 5,
+      "members": [
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "input#password",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle > i.fa-regular.fa-eye"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "form-input-67",
+      "type": "form-input",
+      "name": "#password",
+      "rootSelector": "input#password",
+      "parentSelector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+      "memberCount": 1,
+      "members": [
+        "input#password"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "form-label-68",
+      "type": "form-label",
+      "name": "label",
+      "rootSelector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+      "parentSelector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+      "memberCount": 1,
+      "members": [
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "password-visibility-control-69",
+      "type": "password-visibility-control",
+      "name": ".password-toggle",
+      "rootSelector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+      "parentSelector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+      "memberCount": 2,
+      "members": [
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle > i.fa-regular.fa-eye"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "icon-70",
+      "type": "icon",
+      "name": ".fa-regular.fa-eye",
+      "rootSelector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle > i.fa-regular.fa-eye",
+      "parentSelector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+      "memberCount": 1,
+      "members": [
+        "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle > i.fa-regular.fa-eye"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "form-label-72",
+      "type": "form-label",
+      "name": "label",
+      "rootSelector": "form#loginForm > div.remember-row:nth-of-type(3) > label",
+      "parentSelector": "form#loginForm > div.remember-row:nth-of-type(3)",
+      "memberCount": 2,
+      "members": [
+        "form#loginForm > div.remember-row:nth-of-type(3) > label",
+        "input#rememberMe"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "form-input-73",
+      "type": "form-input",
+      "name": "#rememberMe",
+      "rootSelector": "input#rememberMe",
+      "parentSelector": "form#loginForm > div.remember-row:nth-of-type(3) > label",
+      "memberCount": 1,
+      "members": [
+        "input#rememberMe"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "form-submit-button-75",
+      "type": "form-submit-button",
+      "name": ".login-btn",
+      "rootSelector": "form#loginForm > button.login-btn",
+      "parentSelector": "form#loginForm",
+      "memberCount": 1,
+      "members": [
+        "form#loginForm > button.login-btn"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "social-divider-76",
+      "type": "social-divider",
+      "name": ".social-divider",
+      "rootSelector": "form#loginForm > div.social-divider:nth-of-type(4)",
+      "parentSelector": "form#loginForm",
+      "memberCount": 2,
+      "members": [
+        "form#loginForm > div.social-divider:nth-of-type(4)",
+        "form#loginForm > div.social-divider:nth-of-type(4) > span"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "text-content-77",
+      "type": "text-content",
+      "name": "span",
+      "rootSelector": "form#loginForm > div.social-divider:nth-of-type(4) > span",
+      "parentSelector": "form#loginForm > div.social-divider:nth-of-type(4)",
+      "memberCount": 1,
+      "members": [
+        "form#loginForm > div.social-divider:nth-of-type(4) > span"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "social-login-group-78",
+      "type": "social-login-group",
+      "name": ".social-login",
+      "rootSelector": "form#loginForm > div.social-login:nth-of-type(5)",
+      "parentSelector": "form#loginForm",
+      "memberCount": 5,
+      "members": [
+        "form#loginForm > div.social-login:nth-of-type(5)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "social-provider-button-79",
+      "type": "social-provider-button",
+      "name": ".social-btn",
+      "rootSelector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+      "parentSelector": "form#loginForm > div.social-login:nth-of-type(5)",
+      "memberCount": 2,
+      "members": [
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "media-80",
+      "type": "media",
+      "name": "img",
+      "rootSelector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img",
+      "parentSelector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+      "memberCount": 1,
+      "members": [
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "social-provider-button-81",
+      "type": "social-provider-button",
+      "name": ".social-btn",
+      "rootSelector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+      "parentSelector": "form#loginForm > div.social-login:nth-of-type(5)",
+      "memberCount": 2,
+      "members": [
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    },
+    {
+      "groupId": "media-82",
+      "type": "media",
+      "name": ".github-icon",
+      "rootSelector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon",
+      "parentSelector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+      "memberCount": 1,
+      "members": [
+        "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon"
+      ],
+      "evidence": "DOM attributes, element type and selector hierarchy",
+      "confidence": "medium",
+      "confidenceScore": 0.85
+    }
+  ],
+  "relationships": {
+    "parentChild": [
+      {
+        "type": "parent-child",
+        "parent": "html",
+        "child": "html > head",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > meta:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > meta:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > title",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(4)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(5)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(6)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(7)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(8)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html",
+        "child": "html > body",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > div.background-overlay:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > div.bg-glow.glow1:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > div.bg-glow.glow2:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > header.topbar",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar",
+        "child": "html > body > header.topbar > a",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > a",
+        "child": "img#siteLogo",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar",
+        "child": "html > body > header.topbar > nav.nav-links",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "child": "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "child": "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "child": "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar",
+        "child": "html > body > header.topbar > div.topbar-right",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > div.topbar-right",
+        "child": "html > body > header.topbar > div.topbar-right > a.signup-btn",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > div.topbar-right",
+        "child": "button#themeBtn",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > main.login-wrapper",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper",
+        "child": "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+        "child": "html > body > main.login-wrapper > section.login-left:nth-of-type(1) > div.feature-carousel",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-left:nth-of-type(1) > div.feature-carousel",
+        "child": "article#featureCard",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__eyebrow:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span.feature-card__counter-current:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "child": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "child": "img#featureIcon",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "child": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "child": "h2#featureTitle",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "child": "p#featureSubtitle",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "div#featureMainStat",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "div#featureProgress",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureProgress",
+        "child": "span#featureProgressFill",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "p#featureSupport",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "div#featureVisual",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "child": "button#featurePrev",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "child": "div#featureDots",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureDots",
+        "child": "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureDots",
+        "child": "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureDots",
+        "child": "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureDots",
+        "child": "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "child": "button#featureNext",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper",
+        "child": "html > body > main.login-wrapper > div.login-center",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > div.login-center",
+        "child": "video#robotVideo",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > div.login-center",
+        "child": "canvas#robotCanvas",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper",
+        "child": "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+        "child": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "child": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > h2.login-title",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "child": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > p.login-subtitle",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "child": "form#loginForm",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.input-group:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group:nth-of-type(1)",
+        "child": "input#email",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group:nth-of-type(1)",
+        "child": "form#loginForm > div.input-group:nth-of-type(1) > label",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "child": "input#password",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "child": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "child": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "child": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle > i.fa-regular.fa-eye",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "child": "form#loginForm > div.remember-row:nth-of-type(3) > label",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.remember-row:nth-of-type(3) > label",
+        "child": "input#rememberMe",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "child": "a#forgotPasswordLink",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > button.login-btn",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "child": "form#loginForm > div.social-divider:nth-of-type(4) > span",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5)",
+        "child": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "child": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5)",
+        "child": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "child": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "child": "form#loginForm > div.bottom-text:nth-of-type(6) > a",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "div#errorBox",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > footer",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(4)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(5)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      }
+    ],
+    "formDependencies": [
+      {
+        "type": "form-field-control",
+        "group": "form#loginForm > div.input-group:nth-of-type(1)",
+        "input": "input#email",
+        "label": "form#loginForm > div.input-group:nth-of-type(1) > label",
+        "evidence": "Input and label share the same input-group container",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "form-field-control",
+        "group": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "input": "input#password",
+        "label": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "evidence": "Input and label share the same input-group container",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "password-control-dependency",
+        "group": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "input": "input#password",
+        "toggle": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "evidence": "Password toggle is inside the password field group",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "form-submit-dependency",
+        "form": "form#loginForm",
+        "submitButton": "form#loginForm > button.login-btn",
+        "evidence": "Submit button is a direct child of the form",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "form-social-login-dependency",
+        "form": "form#loginForm",
+        "socialLogin": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Social login section is a direct child of the form",
+        "confidence": "high",
+        "confidenceScore": 1
+      }
+    ],
+    "siblingGeometry": [
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > div.bg-glow.glow1:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > div.bg-glow.glow2:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > header.topbar",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > main.login-wrapper",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > footer",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.bg-glow.glow1:nth-of-type(2)",
+        "second": "html > body > header.topbar",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.bg-glow.glow1:nth-of-type(2)",
+        "second": "html > body > main.login-wrapper",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.bg-glow.glow2:nth-of-type(3)",
+        "second": "html > body > main.login-wrapper",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.bg-glow.glow2:nth-of-type(3)",
+        "second": "html > body > footer",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "html > body",
+        "first": "html > body > header.topbar",
+        "second": "html > body > footer",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "first": "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+        "second": "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "first": "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+        "second": "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "first": "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+        "second": "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > header.topbar > div.topbar-right",
+        "first": "html > body > header.topbar > div.topbar-right > a.signup-btn",
+        "second": "button#themeBtn",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > main.login-wrapper",
+        "first": "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+        "second": "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "second": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "div#featureMainStat",
+        "second": "div#featureProgress",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "div#featureMainStat",
+        "second": "p#featureSupport",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "div#featureMainStat",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "div#featureProgress",
+        "second": "p#featureSupport",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "div#featureProgress",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "p#featureSupport",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "div#featureVisual",
+        "second": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__eyebrow:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span.feature-card__counter-current:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "first": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "first": "h2#featureTitle",
+        "second": "p#featureSubtitle",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "first": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > h2.login-title",
+        "second": "form#loginForm",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > button.login-btn",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > button.login-btn",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "second": "form#loginForm > button.login-btn",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "second": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > button.login-btn",
+        "second": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > button.login-btn",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > button.login-btn",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.social-login:nth-of-type(5)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "form#loginForm > div.input-group:nth-of-type(1)",
+        "first": "input#email",
+        "second": "form#loginForm > div.input-group:nth-of-type(1) > label",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "first": "input#password",
+        "second": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "first": "input#password",
+        "second": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "second": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3) > label",
+        "second": "a#forgotPasswordLink",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5)",
+        "first": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      }
+    ],
+    "layoutDependencies": [
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > header.topbar",
+        "children": [
+          "html > body > header.topbar > a",
+          "html > body > header.topbar > nav.nav-links",
+          "html > body > header.topbar > div.topbar-right"
+        ],
+        "childCount": 3,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > header.topbar > nav.nav-links",
+        "children": [
+          "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+          "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+          "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)"
+        ],
+        "childCount": 3,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > header.topbar > div.topbar-right",
+        "children": [
+          "html > body > header.topbar > div.topbar-right > a.signup-btn",
+          "button#themeBtn"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > main.login-wrapper",
+        "children": [
+          "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+          "html > body > main.login-wrapper > div.login-center",
+          "html > body > main.login-wrapper > section.login-right:nth-of-type(2)"
+        ],
+        "childCount": 3,
+        "layoutClassification": "grid-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard",
+        "children": [
+          "article#featureCard > div.feature-card__header:nth-of-type(1)",
+          "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+          "div#featureMainStat",
+          "div#featureProgress",
+          "p#featureSupport",
+          "div#featureVisual",
+          "article#featureCard > div.feature-carousel__footer:nth-of-type(6)"
+        ],
+        "childCount": 7,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "children": [
+          "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__eyebrow:nth-of-type(1)",
+          "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "children": [
+          "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+          "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "children": [
+          "img#featureIcon"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "children": [
+          "h2#featureTitle",
+          "p#featureSubtitle"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "children": [
+          "button#featurePrev",
+          "div#featureDots",
+          "button#featureNext"
+        ],
+        "childCount": 3,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "div#featureDots",
+        "children": [
+          "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+          "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+          "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+          "div#featureDots > button.feature-carousel__selector:nth-of-type(4)"
+        ],
+        "childCount": 4,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > main.login-wrapper > div.login-center",
+        "children": [
+          "video#robotVideo",
+          "canvas#robotCanvas"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+        "children": [
+          "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.input-group:nth-of-type(1)",
+        "children": [
+          "input#email",
+          "form#loginForm > div.input-group:nth-of-type(1) > label"
+        ],
+        "childCount": 2,
+        "layoutClassification": "positioned-element",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "children": [
+          "input#password",
+          "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+          "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle"
+        ],
+        "childCount": 3,
+        "layoutClassification": "positioned-element",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "children": [
+          "form#loginForm > div.remember-row:nth-of-type(3) > label",
+          "a#forgotPasswordLink"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "children": [
+          "form#loginForm > div.social-divider:nth-of-type(4) > span"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.social-login:nth-of-type(5)",
+        "children": [
+          "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+          "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "children": [
+          "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "children": [
+          "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      }
+    ],
+    "all": [
+      {
+        "type": "parent-child",
+        "parent": "html",
+        "child": "html > head",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > meta:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > meta:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > title",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(4)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(5)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(6)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(7)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > head",
+        "child": "html > head > link:nth-of-type(8)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html",
+        "child": "html > body",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > div.background-overlay:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > div.bg-glow.glow1:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > div.bg-glow.glow2:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > header.topbar",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar",
+        "child": "html > body > header.topbar > a",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > a",
+        "child": "img#siteLogo",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar",
+        "child": "html > body > header.topbar > nav.nav-links",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "child": "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "child": "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "child": "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar",
+        "child": "html > body > header.topbar > div.topbar-right",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > div.topbar-right",
+        "child": "html > body > header.topbar > div.topbar-right > a.signup-btn",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > header.topbar > div.topbar-right",
+        "child": "button#themeBtn",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > main.login-wrapper",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper",
+        "child": "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+        "child": "html > body > main.login-wrapper > section.login-left:nth-of-type(1) > div.feature-carousel",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-left:nth-of-type(1) > div.feature-carousel",
+        "child": "article#featureCard",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__eyebrow:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span.feature-card__counter-current:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "child": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "child": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "child": "img#featureIcon",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "child": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "child": "h2#featureTitle",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "child": "p#featureSubtitle",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "div#featureMainStat",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "div#featureProgress",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureProgress",
+        "child": "span#featureProgressFill",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "p#featureSupport",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "div#featureVisual",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard",
+        "child": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "child": "button#featurePrev",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "child": "div#featureDots",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureDots",
+        "child": "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureDots",
+        "child": "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureDots",
+        "child": "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "div#featureDots",
+        "child": "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "child": "button#featureNext",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper",
+        "child": "html > body > main.login-wrapper > div.login-center",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > div.login-center",
+        "child": "video#robotVideo",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > div.login-center",
+        "child": "canvas#robotCanvas",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper",
+        "child": "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+        "child": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "child": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > h2.login-title",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "child": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > p.login-subtitle",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "child": "form#loginForm",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.input-group:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group:nth-of-type(1)",
+        "child": "input#email",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group:nth-of-type(1)",
+        "child": "form#loginForm > div.input-group:nth-of-type(1) > label",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "child": "input#password",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "child": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "child": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "child": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle > i.fa-regular.fa-eye",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "child": "form#loginForm > div.remember-row:nth-of-type(3) > label",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.remember-row:nth-of-type(3) > label",
+        "child": "input#rememberMe",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "child": "a#forgotPasswordLink",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > button.login-btn",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "child": "form#loginForm > div.social-divider:nth-of-type(4) > span",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5)",
+        "child": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "child": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5)",
+        "child": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "child": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm",
+        "child": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "child": "form#loginForm > div.bottom-text:nth-of-type(6) > a",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "div#errorBox",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > footer",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(1)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(2)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(3)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(4)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "parent-child",
+        "parent": "html > body",
+        "child": "html > body > script:nth-of-type(5)",
+        "evidence": "DOM parentSelector",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "form-field-control",
+        "group": "form#loginForm > div.input-group:nth-of-type(1)",
+        "input": "input#email",
+        "label": "form#loginForm > div.input-group:nth-of-type(1) > label",
+        "evidence": "Input and label share the same input-group container",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "form-field-control",
+        "group": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "input": "input#password",
+        "label": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "evidence": "Input and label share the same input-group container",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "password-control-dependency",
+        "group": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "input": "input#password",
+        "toggle": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "evidence": "Password toggle is inside the password field group",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "form-submit-dependency",
+        "form": "form#loginForm",
+        "submitButton": "form#loginForm > button.login-btn",
+        "evidence": "Submit button is a direct child of the form",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "form-social-login-dependency",
+        "form": "form#loginForm",
+        "socialLogin": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Social login section is a direct child of the form",
+        "confidence": "high",
+        "confidenceScore": 1
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > div.bg-glow.glow1:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > div.bg-glow.glow2:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > header.topbar",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > main.login-wrapper",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.background-overlay:nth-of-type(1)",
+        "second": "html > body > footer",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.bg-glow.glow1:nth-of-type(2)",
+        "second": "html > body > header.topbar",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.bg-glow.glow1:nth-of-type(2)",
+        "second": "html > body > main.login-wrapper",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.bg-glow.glow2:nth-of-type(3)",
+        "second": "html > body > main.login-wrapper",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "html > body",
+        "first": "html > body > div.bg-glow.glow2:nth-of-type(3)",
+        "second": "html > body > footer",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "html > body",
+        "first": "html > body > header.topbar",
+        "second": "html > body > footer",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "first": "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+        "second": "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "first": "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+        "second": "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > header.topbar > nav.nav-links",
+        "first": "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+        "second": "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > header.topbar > div.topbar-right",
+        "first": "html > body > header.topbar > div.topbar-right > a.signup-btn",
+        "second": "button#themeBtn",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "html > body > main.login-wrapper",
+        "first": "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+        "second": "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "second": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "div#featureMainStat",
+        "second": "div#featureProgress",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "div#featureMainStat",
+        "second": "p#featureSupport",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "div#featureMainStat",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard",
+        "first": "div#featureProgress",
+        "second": "p#featureSupport",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "div#featureProgress",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "p#featureSupport",
+        "second": "div#featureVisual",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "article#featureCard",
+        "first": "div#featureVisual",
+        "second": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__eyebrow:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+        "first": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span.feature-card__counter-current:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "first": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "second": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "first": "h2#featureTitle",
+        "second": "p#featureSubtitle",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "div#featureDots",
+        "first": "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+        "second": "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+        "first": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > h2.login-title",
+        "second": "form#loginForm",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > button.login-btn",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group:nth-of-type(1)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > button.login-btn",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "second": "form#loginForm > button.login-btn",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "second": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > button.login-btn",
+        "second": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > button.login-btn",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > button.login-btn",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-column",
+        "parent": "form#loginForm",
+        "first": "form#loginForm > div.social-login:nth-of-type(5)",
+        "second": "form#loginForm > div.bottom-text:nth-of-type(6)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "form#loginForm > div.input-group:nth-of-type(1)",
+        "first": "input#email",
+        "second": "form#loginForm > div.input-group:nth-of-type(1) > label",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "first": "input#password",
+        "second": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "geometric-overlap",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "first": "input#password",
+        "second": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "first": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+        "second": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "first": "form#loginForm > div.remember-row:nth-of-type(3) > label",
+        "second": "a#forgotPasswordLink",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "same-row",
+        "parent": "form#loginForm > div.social-login:nth-of-type(5)",
+        "first": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "second": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "evidence": "Measured element rectangles",
+        "confidence": "inferred",
+        "confidenceScore": 0.65
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > header.topbar",
+        "children": [
+          "html > body > header.topbar > a",
+          "html > body > header.topbar > nav.nav-links",
+          "html > body > header.topbar > div.topbar-right"
+        ],
+        "childCount": 3,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > header.topbar > nav.nav-links",
+        "children": [
+          "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+          "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+          "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)"
+        ],
+        "childCount": 3,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > header.topbar > div.topbar-right",
+        "children": [
+          "html > body > header.topbar > div.topbar-right > a.signup-btn",
+          "button#themeBtn"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > main.login-wrapper",
+        "children": [
+          "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+          "html > body > main.login-wrapper > div.login-center",
+          "html > body > main.login-wrapper > section.login-right:nth-of-type(2)"
+        ],
+        "childCount": 3,
+        "layoutClassification": "grid-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard",
+        "children": [
+          "article#featureCard > div.feature-card__header:nth-of-type(1)",
+          "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+          "div#featureMainStat",
+          "div#featureProgress",
+          "p#featureSupport",
+          "div#featureVisual",
+          "article#featureCard > div.feature-carousel__footer:nth-of-type(6)"
+        ],
+        "childCount": 7,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+        "children": [
+          "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__eyebrow:nth-of-type(1)",
+          "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+        "children": [
+          "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+          "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+        "children": [
+          "img#featureIcon"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+        "children": [
+          "h2#featureTitle",
+          "p#featureSubtitle"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+        "children": [
+          "button#featurePrev",
+          "div#featureDots",
+          "button#featureNext"
+        ],
+        "childCount": 3,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "div#featureDots",
+        "children": [
+          "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+          "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+          "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+          "div#featureDots > button.feature-carousel__selector:nth-of-type(4)"
+        ],
+        "childCount": 4,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > main.login-wrapper > div.login-center",
+        "children": [
+          "video#robotVideo",
+          "canvas#robotCanvas"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+        "children": [
+          "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.input-group:nth-of-type(1)",
+        "children": [
+          "input#email",
+          "form#loginForm > div.input-group:nth-of-type(1) > label"
+        ],
+        "childCount": 2,
+        "layoutClassification": "positioned-element",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+        "children": [
+          "input#password",
+          "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+          "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle"
+        ],
+        "childCount": 3,
+        "layoutClassification": "positioned-element",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.remember-row:nth-of-type(3)",
+        "children": [
+          "form#loginForm > div.remember-row:nth-of-type(3) > label",
+          "a#forgotPasswordLink"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.social-divider:nth-of-type(4)",
+        "children": [
+          "form#loginForm > div.social-divider:nth-of-type(4) > span"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.social-login:nth-of-type(5)",
+        "children": [
+          "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+          "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)"
+        ],
+        "childCount": 2,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+        "children": [
+          "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      },
+      {
+        "type": "layout-container-dependency",
+        "container": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+        "children": [
+          "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon"
+        ],
+        "childCount": 1,
+        "layoutClassification": "flex-container",
+        "evidence": "Direct DOM children of a layout container",
+        "confidence": "high",
+        "confidenceScore": 0.95
+      }
+    ]
+  }
+}

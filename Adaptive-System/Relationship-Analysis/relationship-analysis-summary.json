@@ -1,0 +1,4107 @@
+{
+  "generatedAt": "2026-11-19T06:59:38.419Z",
+  "pagesAnalyzed": 4,
+  "totalElements": 384,
+  "totalFunctionalGroups": 182,
+  "totalRelationships": 743,
+  "pageResults": [
+    {
+      "pageId": "login",
+      "theme": "dark",
+      "elementCount": 92,
+      "functionalGroupCount": 34,
+      "parentChildRelationshipCount": 91,
+      "formDependencyCount": 5,
+      "geometricRelationshipCount": 66,
+      "layoutDependencyCount": 20,
+      "totalRelationshipCount": 182
+    },
+    {
+      "pageId": "login",
+      "theme": "light",
+      "elementCount": 92,
+      "functionalGroupCount": 34,
+      "parentChildRelationshipCount": 91,
+      "formDependencyCount": 5,
+      "geometricRelationshipCount": 65,
+      "layoutDependencyCount": 20,
+      "totalRelationshipCount": 181
+    },
+    {
+      "pageId": "signup",
+      "theme": "dark",
+      "elementCount": 100,
+      "functionalGroupCount": 57,
+      "parentChildRelationshipCount": 99,
+      "formDependencyCount": 8,
+      "geometricRelationshipCount": 57,
+      "layoutDependencyCount": 26,
+      "totalRelationshipCount": 190
+    },
+    {
+      "pageId": "signup",
+      "theme": "light",
+      "elementCount": 100,
+      "functionalGroupCount": 57,
+      "parentChildRelationshipCount": 99,
+      "formDependencyCount": 8,
+      "geometricRelationshipCount": 57,
+      "layoutDependencyCount": 26,
+      "totalRelationshipCount": 190
+    }
+  ],
+  "themeComparisons": [
+    {
+      "pageId": "login",
+      "darkLightComparison": {
+        "matchedElementCount": 92,
+        "missingInLight": [],
+        "missingInDark": [],
+        "geometryComparisons": [
+          {
+            "selector": "html",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > meta:nth-of-type(1)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > meta:nth-of-type(2)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > title",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(1)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(2)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(3)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(4)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(5)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(6)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(7)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(8)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > div.background-overlay:nth-of-type(1)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > div.bg-glow.glow1:nth-of-type(2)",
+            "dark": {
+              "x": -180,
+              "y": -180,
+              "width": 520,
+              "height": 520
+            },
+            "light": {
+              "x": -180,
+              "y": -180,
+              "width": 520,
+              "height": 520
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > div.bg-glow.glow2:nth-of-type(3)",
+            "dark": {
+              "x": 1032,
+              "y": 430,
+              "width": 520,
+              "height": 520
+            },
+            "light": {
+              "x": 1032,
+              "y": 430,
+              "width": 520,
+              "height": 520
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 73.77
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 70.97
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": -2.8
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > a",
+            "dark": {
+              "x": 68.59,
+              "y": 5,
+              "width": 170,
+              "height": 62.77
+            },
+            "light": {
+              "x": 68.59,
+              "y": 5,
+              "width": 170,
+              "height": 59.97
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": -2.8
+            }
+          },
+          {
+            "selector": "img#siteLogo",
+            "dark": {
+              "x": 68.59,
+              "y": 5,
+              "width": 170,
+              "height": 55.77
+            },
+            "light": {
+              "x": 68.59,
+              "y": 5,
+              "width": 170,
+              "height": 52.97
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": -2.8
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > nav.nav-links",
+            "dark": {
+              "x": 567.77,
+              "y": 23.88,
+              "width": 261.42,
+              "height": 25
+            },
+            "light": {
+              "x": 567.77,
+              "y": 22.48,
+              "width": 261.42,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+            "dark": {
+              "x": 567.77,
+              "y": 23.88,
+              "width": 47.98,
+              "height": 25
+            },
+            "light": {
+              "x": 567.77,
+              "y": 22.48,
+              "width": 47.98,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+            "dark": {
+              "x": 647.75,
+              "y": 23.88,
+              "width": 69.09,
+              "height": 25
+            },
+            "light": {
+              "x": 647.75,
+              "y": 22.48,
+              "width": 69.09,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)",
+            "dark": {
+              "x": 748.84,
+              "y": 23.88,
+              "width": 80.34,
+              "height": 25
+            },
+            "light": {
+              "x": 748.84,
+              "y": 22.48,
+              "width": 80.34,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > div.topbar-right",
+            "dark": {
+              "x": 1158.36,
+              "y": 14.88,
+              "width": 145.05,
+              "height": 43
+            },
+            "light": {
+              "x": 1158.36,
+              "y": 13.48,
+              "width": 145.05,
+              "height": 43
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > div.topbar-right > a.signup-btn",
+            "dark": {
+              "x": 1158.36,
+              "y": 14.88,
+              "width": 91.05,
+              "height": 43
+            },
+            "light": {
+              "x": 1158.36,
+              "y": 13.48,
+              "width": 91.05,
+              "height": 43
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "button#themeBtn",
+            "dark": {
+              "x": 1263.41,
+              "y": 16.38,
+              "width": 40,
+              "height": 40
+            },
+            "light": {
+              "x": 1263.41,
+              "y": 14.98,
+              "width": 40,
+              "height": 40
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.login-wrapper",
+            "dark": {
+              "x": 27.44,
+              "y": 73.77,
+              "width": 1317.11,
+              "height": 652.23
+            },
+            "light": {
+              "x": 27.44,
+              "y": 70.97,
+              "width": 1317.11,
+              "height": 655.03
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 2.8
+            }
+          },
+          {
+            "selector": "html > body > main.login-wrapper > section.login-left:nth-of-type(1)",
+            "dark": {
+              "x": 68.59,
+              "y": 110.88,
+              "width": 340,
+              "height": 580
+            },
+            "light": {
+              "x": 53.59,
+              "y": 109.48,
+              "width": 340,
+              "height": 580
+            },
+            "differences": {
+              "x": -15,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.login-wrapper > section.login-left:nth-of-type(1) > div.feature-carousel",
+            "dark": {
+              "x": 68.59,
+              "y": 110.88,
+              "width": 340,
+              "height": 580
+            },
+            "light": {
+              "x": 53.59,
+              "y": 109.48,
+              "width": 340,
+              "height": 580
+            },
+            "differences": {
+              "x": -15,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard",
+            "dark": {
+              "x": 46.59,
+              "y": 110.88,
+              "width": 377.39,
+              "height": 580
+            },
+            "light": {
+              "x": 53.59,
+              "y": 129.48,
+              "width": 377.39,
+              "height": 580
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard > div.feature-card__header:nth-of-type(1)",
+            "dark": {
+              "x": 48.59,
+              "y": 112.88,
+              "width": 373.39,
+              "height": 46.25
+            },
+            "light": {
+              "x": 55.59,
+              "y": 131.48,
+              "width": 373.39,
+              "height": 46.25
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__eyebrow:nth-of-type(1)",
+            "dark": {
+              "x": 80.59,
+              "y": 138.88,
+              "width": 198.63,
+              "height": 20.25
+            },
+            "light": {
+              "x": 87.59,
+              "y": 157.48,
+              "width": 198.63,
+              "height": 20.25
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2)",
+            "dark": {
+              "x": 341.45,
+              "y": 138.88,
+              "width": 48.53,
+              "height": 20.25
+            },
+            "light": {
+              "x": 348.45,
+              "y": 157.48,
+              "width": 48.53,
+              "height": 20.25
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span.feature-card__counter-current:nth-of-type(1)",
+            "dark": {
+              "x": 341.45,
+              "y": 137.88,
+              "width": 15.42,
+              "height": 21
+            },
+            "light": {
+              "x": 348.45,
+              "y": 156.48,
+              "width": 15.42,
+              "height": 21
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard > div.feature-card__header:nth-of-type(1) > div.feature-card__counter:nth-of-type(2) > span:nth-of-type(2)",
+            "dark": {
+              "x": 360.06,
+              "y": 137.88,
+              "width": 29.92,
+              "height": 21
+            },
+            "light": {
+              "x": 367.06,
+              "y": 156.48,
+              "width": 29.92,
+              "height": 21
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard > div.feature-card__identity:nth-of-type(2)",
+            "dark": {
+              "x": 48.59,
+              "y": 159.13,
+              "width": 373.39,
+              "height": 98
+            },
+            "light": {
+              "x": 55.59,
+              "y": 177.73,
+              "width": 373.39,
+              "height": 98
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__icon:nth-of-type(1)",
+            "dark": {
+              "x": 80.59,
+              "y": 189.13,
+              "width": 66,
+              "height": 68
+            },
+            "light": {
+              "x": 87.59,
+              "y": 207.73,
+              "width": 68,
+              "height": 68
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 2,
+              "height": 0
+            }
+          },
+          {
+            "selector": "img#featureIcon",
+            "dark": {
+              "x": 73.59,
+              "y": 183.13,
+              "width": 80,
+              "height": 80
+            },
+            "light": {
+              "x": 81.59,
+              "y": 201.73,
+              "width": 80,
+              "height": 80
+            },
+            "differences": {
+              "x": 8,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard > div.feature-card__identity:nth-of-type(2) > div.feature-card__identity-text:nth-of-type(2)",
+            "dark": {
+              "x": 166.59,
+              "y": 194.03,
+              "width": 197.48,
+              "height": 58.19
+            },
+            "light": {
+              "x": 175.59,
+              "y": 212.64,
+              "width": 197.48,
+              "height": 58.19
+            },
+            "differences": {
+              "x": 9,
+              "y": 18.61,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "h2#featureTitle",
+            "dark": {
+              "x": 166.59,
+              "y": 194.03,
+              "width": 197.48,
+              "height": 28.8
+            },
+            "light": {
+              "x": 175.59,
+              "y": 212.64,
+              "width": 197.48,
+              "height": 28.8
+            },
+            "differences": {
+              "x": 9,
+              "y": 18.61,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "p#featureSubtitle",
+            "dark": {
+              "x": 166.59,
+              "y": 229.83,
+              "width": 197.48,
+              "height": 22.39
+            },
+            "light": {
+              "x": 175.59,
+              "y": 248.44,
+              "width": 197.48,
+              "height": 22.39
+            },
+            "differences": {
+              "x": 9,
+              "y": 18.61,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#featureMainStat",
+            "dark": {
+              "x": 80.59,
+              "y": 276.13,
+              "width": 309.39,
+              "height": 29.39
+            },
+            "light": {
+              "x": 87.59,
+              "y": 294.73,
+              "width": 309.39,
+              "height": 29.39
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#featureProgress",
+            "dark": {
+              "x": 80.59,
+              "y": 320.52,
+              "width": 309.39,
+              "height": 11
+            },
+            "light": {
+              "x": 87.59,
+              "y": 339.13,
+              "width": 309.39,
+              "height": 11
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.61,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "span#featureProgressFill",
+            "dark": {
+              "x": 81.59,
+              "y": 321.52,
+              "width": 215.17,
+              "height": 9
+            },
+            "light": {
+              "x": 87.59,
+              "y": 339.13,
+              "width": 216.56,
+              "height": 11
+            },
+            "differences": {
+              "x": 6,
+              "y": 17.61,
+              "width": 1.39,
+              "height": 2
+            }
+          },
+          {
+            "selector": "p#featureSupport",
+            "dark": {
+              "x": 80.59,
+              "y": 343.52,
+              "width": 309.39,
+              "height": 20.3
+            },
+            "light": {
+              "x": 87.59,
+              "y": 362.13,
+              "width": 309.39,
+              "height": 20.3
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.61,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#featureVisual",
+            "dark": {
+              "x": 48.59,
+              "y": 112.88,
+              "width": 373.39,
+              "height": 576
+            },
+            "light": {
+              "x": 55.59,
+              "y": 131.48,
+              "width": 373.39,
+              "height": 576
+            },
+            "differences": {
+              "x": 7,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "article#featureCard > div.feature-carousel__footer:nth-of-type(6)",
+            "dark": {
+              "x": 48.59,
+              "y": 618.88,
+              "width": 373.39,
+              "height": 40
+            },
+            "light": {
+              "x": 55.59,
+              "y": 625.48,
+              "width": 373.39,
+              "height": 52
+            },
+            "differences": {
+              "x": 7,
+              "y": 6.6,
+              "width": 0,
+              "height": 12
+            }
+          },
+          {
+            "selector": "button#featurePrev",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#featureDots",
+            "dark": {
+              "x": 179.28,
+              "y": 618.88,
+              "width": 112,
+              "height": 16
+            },
+            "light": {
+              "x": 186.3,
+              "y": 638.48,
+              "width": 112,
+              "height": 16
+            },
+            "differences": {
+              "x": 7.02,
+              "y": 19.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#featureDots > button.feature-carousel__selector:nth-of-type(1)",
+            "dark": {
+              "x": 179.28,
+              "y": 618.88,
+              "width": 16,
+              "height": 16
+            },
+            "light": {
+              "x": 186.3,
+              "y": 638.48,
+              "width": 16,
+              "height": 16
+            },
+            "differences": {
+              "x": 7.02,
+              "y": 19.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#featureDots > button.feature-carousel__selector:nth-of-type(2)",
+            "dark": {
+              "x": 211.28,
+              "y": 618.88,
+              "width": 16,
+              "height": 16
+            },
+            "light": {
+              "x": 218.3,
+              "y": 638.48,
+              "width": 16,
+              "height": 16
+            },
+            "differences": {
+              "x": 7.02,
+              "y": 19.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#featureDots > button.feature-carousel__selector:nth-of-type(3)",
+            "dark": {
+              "x": 243.28,
+              "y": 618.88,
+              "width": 16,
+              "height": 16
+            },
+            "light": {
+              "x": 250.3,
+              "y": 638.48,
+              "width": 16,
+              "height": 16
+            },
+            "differences": {
+              "x": 7.02,
+              "y": 19.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#featureDots > button.feature-carousel__selector:nth-of-type(4)",
+            "dark": {
+              "x": 275.28,
+              "y": 618.88,
+              "width": 16,
+              "height": 16
+            },
+            "light": {
+              "x": 282.3,
+              "y": 638.48,
+              "width": 16,
+              "height": 16
+            },
+            "differences": {
+              "x": 7.02,
+              "y": 19.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "button#featureNext",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.login-wrapper > div.login-center",
+            "dark": {
+              "x": 470.59,
+              "y": 312.41,
+              "width": 430.8,
+              "height": 236.94
+            },
+            "light": {
+              "x": 460.59,
+              "y": 341.78,
+              "width": 430.8,
+              "height": 215.39
+            },
+            "differences": {
+              "x": -10,
+              "y": 29.37,
+              "width": 0,
+              "height": -21.55
+            }
+          },
+          {
+            "selector": "video#robotVideo",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "canvas#robotCanvas",
+            "dark": {
+              "x": 427.51,
+              "y": 288.71,
+              "width": 516.96,
+              "height": 284.32
+            },
+            "light": {
+              "x": 417.51,
+              "y": 320.24,
+              "width": 516.96,
+              "height": 258.47
+            },
+            "differences": {
+              "x": -10,
+              "y": 31.53,
+              "width": 0,
+              "height": -25.85
+            }
+          },
+          {
+            "selector": "html > body > main.login-wrapper > section.login-right:nth-of-type(2)",
+            "dark": {
+              "x": 883.39,
+              "y": 110.88,
+              "width": 420,
+              "height": 580
+            },
+            "light": {
+              "x": 898.39,
+              "y": 109.48,
+              "width": 420,
+              "height": 580
+            },
+            "differences": {
+              "x": 15,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card",
+            "dark": {
+              "x": 938.39,
+              "y": 110.88,
+              "width": 400,
+              "height": 580
+            },
+            "light": {
+              "x": 928.39,
+              "y": 129.48,
+              "width": 400,
+              "height": 580
+            },
+            "differences": {
+              "x": -10,
+              "y": 18.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > h2.login-title",
+            "dark": {
+              "x": 970.39,
+              "y": 142.88,
+              "width": 336,
+              "height": 35
+            },
+            "light": {
+              "x": 960.39,
+              "y": 147.48,
+              "width": 336,
+              "height": 35
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.login-wrapper > section.login-right:nth-of-type(2) > div.login-card > p.login-subtitle",
+            "dark": {
+              "x": 970.39,
+              "y": 187.88,
+              "width": 336,
+              "height": 0
+            },
+            "light": {
+              "x": 960.39,
+              "y": 192.48,
+              "width": 336,
+              "height": 0
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm",
+            "dark": {
+              "x": 970.39,
+              "y": 207.88,
+              "width": 336,
+              "height": 443
+            },
+            "light": {
+              "x": 960.39,
+              "y": 212.48,
+              "width": 336,
+              "height": 443
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.input-group:nth-of-type(1)",
+            "dark": {
+              "x": 970.39,
+              "y": 207.88,
+              "width": 336,
+              "height": 48
+            },
+            "light": {
+              "x": 960.39,
+              "y": 212.48,
+              "width": 336,
+              "height": 48
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "input#email",
+            "dark": {
+              "x": 970.39,
+              "y": 207.88,
+              "width": 336,
+              "height": 48
+            },
+            "light": {
+              "x": 960.39,
+              "y": 212.48,
+              "width": 336,
+              "height": 48
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.input-group:nth-of-type(1) > label",
+            "dark": {
+              "x": 970.39,
+              "y": 225.88,
+              "width": 112.66,
+              "height": 25
+            },
+            "light": {
+              "x": 960.39,
+              "y": 230.48,
+              "width": 112.66,
+              "height": 25
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2)",
+            "dark": {
+              "x": 970.39,
+              "y": 279.88,
+              "width": 336,
+              "height": 48
+            },
+            "light": {
+              "x": 960.39,
+              "y": 284.48,
+              "width": 336,
+              "height": 48
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "input#password",
+            "dark": {
+              "x": 970.39,
+              "y": 279.88,
+              "width": 336,
+              "height": 48
+            },
+            "light": {
+              "x": 960.39,
+              "y": 284.48,
+              "width": 336,
+              "height": 48
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > label",
+            "dark": {
+              "x": 970.39,
+              "y": 297.88,
+              "width": 76.94,
+              "height": 25
+            },
+            "light": {
+              "x": 960.39,
+              "y": 302.48,
+              "width": 76.94,
+              "height": 25
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle",
+            "dark": {
+              "x": 1272.14,
+              "y": 294.88,
+              "width": 20.25,
+              "height": 18
+            },
+            "light": {
+              "x": 1262.14,
+              "y": 299.48,
+              "width": 20.25,
+              "height": 18
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.input-group.password-wrapper:nth-of-type(2) > button.password-toggle > i.fa-regular.fa-eye",
+            "dark": {
+              "x": 1272.14,
+              "y": 294.88,
+              "width": 20.25,
+              "height": 18
+            },
+            "light": {
+              "x": 1262.14,
+              "y": 299.48,
+              "width": 20.25,
+              "height": 18
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.remember-row:nth-of-type(3)",
+            "dark": {
+              "x": 970.39,
+              "y": 351.88,
+              "width": 336,
+              "height": 21
+            },
+            "light": {
+              "x": 960.39,
+              "y": 356.48,
+              "width": 336,
+              "height": 21
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.remember-row:nth-of-type(3) > label",
+            "dark": {
+              "x": 970.39,
+              "y": 351.88,
+              "width": 146,
+              "height": 21
+            },
+            "light": {
+              "x": 960.39,
+              "y": 356.48,
+              "width": 146,
+              "height": 21
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "input#rememberMe",
+            "dark": {
+              "x": 970.39,
+              "y": 353.88,
+              "width": 13,
+              "height": 13
+            },
+            "light": {
+              "x": 960.39,
+              "y": 358.48,
+              "width": 13,
+              "height": 13
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "a#forgotPasswordLink",
+            "dark": {
+              "x": 1183.23,
+              "y": 351.88,
+              "width": 123.16,
+              "height": 21
+            },
+            "light": {
+              "x": 1173.23,
+              "y": 356.48,
+              "width": 123.16,
+              "height": 21
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > button.login-btn",
+            "dark": {
+              "x": 970.39,
+              "y": 396.88,
+              "width": 336,
+              "height": 57
+            },
+            "light": {
+              "x": 960.39,
+              "y": 401.48,
+              "width": 336,
+              "height": 57
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.social-divider:nth-of-type(4)",
+            "dark": {
+              "x": 970.39,
+              "y": 487.88,
+              "width": 336,
+              "height": 20
+            },
+            "light": {
+              "x": 960.39,
+              "y": 492.48,
+              "width": 336,
+              "height": 20
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.social-divider:nth-of-type(4) > span",
+            "dark": {
+              "x": 1082.3,
+              "y": 487.88,
+              "width": 112.19,
+              "height": 20
+            },
+            "light": {
+              "x": 1072.3,
+              "y": 492.48,
+              "width": 112.19,
+              "height": 20
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.social-login:nth-of-type(5)",
+            "dark": {
+              "x": 970.39,
+              "y": 539.88,
+              "width": 336,
+              "height": 52
+            },
+            "light": {
+              "x": 960.39,
+              "y": 544.48,
+              "width": 336,
+              "height": 52
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1)",
+            "dark": {
+              "x": 1079.39,
+              "y": 539.88,
+              "width": 52,
+              "height": 52
+            },
+            "light": {
+              "x": 1069.39,
+              "y": 544.48,
+              "width": 52,
+              "height": 52
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(1) > img",
+            "dark": {
+              "x": 1093.39,
+              "y": 553.88,
+              "width": 24,
+              "height": 24
+            },
+            "light": {
+              "x": 1083.39,
+              "y": 558.48,
+              "width": 24,
+              "height": 24
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2)",
+            "dark": {
+              "x": 1145.39,
+              "y": 539.88,
+              "width": 52,
+              "height": 52
+            },
+            "light": {
+              "x": 1135.39,
+              "y": 544.48,
+              "width": 52,
+              "height": 52
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.social-login:nth-of-type(5) > a.social-btn:nth-of-type(2) > img.github-icon",
+            "dark": {
+              "x": 1159.39,
+              "y": 553.88,
+              "width": 24,
+              "height": 24
+            },
+            "light": {
+              "x": 1149.39,
+              "y": 558.48,
+              "width": 24,
+              "height": 24
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.bottom-text:nth-of-type(6)",
+            "dark": {
+              "x": 970.39,
+              "y": 629.88,
+              "width": 336,
+              "height": 21
+            },
+            "light": {
+              "x": 960.39,
+              "y": 634.48,
+              "width": 336,
+              "height": 21
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#loginForm > div.bottom-text:nth-of-type(6) > a",
+            "dark": {
+              "x": 1149.98,
+              "y": 629.88,
+              "width": 111.7,
+              "height": 20
+            },
+            "light": {
+              "x": 1139.98,
+              "y": 634.48,
+              "width": 111.7,
+              "height": 20
+            },
+            "differences": {
+              "x": -10,
+              "y": 4.6,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#errorBox",
+            "dark": {
+              "x": 655,
+              "y": 92,
+              "width": 62,
+              "height": 26
+            },
+            "light": {
+              "x": 655,
+              "y": 92,
+              "width": 62,
+              "height": 26
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > footer",
+            "dark": {
+              "x": 0,
+              "y": 726,
+              "width": 1372,
+              "height": 44
+            },
+            "light": {
+              "x": 0,
+              "y": 726,
+              "width": 1372,
+              "height": 44
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > script:nth-of-type(1)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > script:nth-of-type(2)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > script:nth-of-type(3)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > script:nth-of-type(4)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > script:nth-of-type(5)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "pageId": "signup",
+      "darkLightComparison": {
+        "matchedElementCount": 100,
+        "missingInLight": [],
+        "missingInDark": [],
+        "geometryComparisons": [
+          {
+            "selector": "html",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770.77
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 771.97
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 1.2
+            }
+          },
+          {
+            "selector": "html > head",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > meta:nth-of-type(1)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > meta:nth-of-type(2)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > title",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(1)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(2)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(3)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(4)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(5)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(6)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > head > link:nth-of-type(7)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770.77
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 771.97
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 1.2
+            }
+          },
+          {
+            "selector": "html > body > div.background-overlay:nth-of-type(1)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 770
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 73.77
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 1372,
+              "height": 70.97
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": -2.8
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > a",
+            "dark": {
+              "x": 68.59,
+              "y": 5,
+              "width": 170,
+              "height": 62.77
+            },
+            "light": {
+              "x": 68.59,
+              "y": 5,
+              "width": 170,
+              "height": 59.97
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": -2.8
+            }
+          },
+          {
+            "selector": "img#siteLogo",
+            "dark": {
+              "x": 68.59,
+              "y": 5,
+              "width": 170,
+              "height": 55.77
+            },
+            "light": {
+              "x": 68.59,
+              "y": 5,
+              "width": 170,
+              "height": 52.97
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": -2.8
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > nav.nav-links",
+            "dark": {
+              "x": 574.58,
+              "y": 23.88,
+              "width": 261.42,
+              "height": 25
+            },
+            "light": {
+              "x": 574.58,
+              "y": 22.48,
+              "width": 261.42,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > nav.nav-links > a:nth-of-type(1)",
+            "dark": {
+              "x": 574.58,
+              "y": 23.88,
+              "width": 47.98,
+              "height": 25
+            },
+            "light": {
+              "x": 574.58,
+              "y": 22.48,
+              "width": 47.98,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > nav.nav-links > a:nth-of-type(2)",
+            "dark": {
+              "x": 654.56,
+              "y": 23.88,
+              "width": 69.09,
+              "height": 25
+            },
+            "light": {
+              "x": 654.56,
+              "y": 22.48,
+              "width": 69.09,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > nav.nav-links > a:nth-of-type(3)",
+            "dark": {
+              "x": 755.66,
+              "y": 23.88,
+              "width": 80.34,
+              "height": 25
+            },
+            "light": {
+              "x": 755.66,
+              "y": 22.48,
+              "width": 80.34,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > div.topbar-right",
+            "dark": {
+              "x": 1171.97,
+              "y": 14.88,
+              "width": 131.44,
+              "height": 43
+            },
+            "light": {
+              "x": 1171.97,
+              "y": 13.48,
+              "width": 131.44,
+              "height": 43
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > header.topbar > div.topbar-right > a.login-btn",
+            "dark": {
+              "x": 1171.97,
+              "y": 14.88,
+              "width": 77.44,
+              "height": 43
+            },
+            "light": {
+              "x": 1171.97,
+              "y": 13.48,
+              "width": 77.44,
+              "height": 43
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "button#themeBtn",
+            "dark": {
+              "x": 1263.41,
+              "y": 16.38,
+              "width": 40,
+              "height": 40
+            },
+            "light": {
+              "x": 1263.41,
+              "y": 14.98,
+              "width": 40,
+              "height": 40
+            },
+            "differences": {
+              "x": 0,
+              "y": -1.4,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper",
+            "dark": {
+              "x": 20.58,
+              "y": 73.77,
+              "width": 1330.83,
+              "height": 666
+            },
+            "light": {
+              "x": 20.58,
+              "y": 70.97,
+              "width": 1330.83,
+              "height": 663
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": -3
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1)",
+            "dark": {
+              "x": 61.73,
+              "y": 83.77,
+              "width": 360,
+              "height": 648
+            },
+            "light": {
+              "x": 61.73,
+              "y": 80.97,
+              "width": 360,
+              "height": 645
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": -3
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1)",
+            "dark": {
+              "x": 61.73,
+              "y": 83.77,
+              "width": 360,
+              "height": 236
+            },
+            "light": {
+              "x": 61.73,
+              "y": 80.97,
+              "width": 360,
+              "height": 238
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 2
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-top:nth-of-type(1)",
+            "dark": {
+              "x": 62.73,
+              "y": 84.77,
+              "width": 358,
+              "height": 202
+            },
+            "light": {
+              "x": 63.73,
+              "y": 82.97,
+              "width": 356,
+              "height": 202
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": -2,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-top:nth-of-type(1) > div.immortal-image-wrap:nth-of-type(1)",
+            "dark": {
+              "x": 62.73,
+              "y": 84.77,
+              "width": 170,
+              "height": 202
+            },
+            "light": {
+              "x": 63.73,
+              "y": 82.97,
+              "width": 170,
+              "height": 202
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-top:nth-of-type(1) > div.immortal-image-wrap:nth-of-type(1) > img",
+            "dark": {
+              "x": 62.73,
+              "y": 99.77,
+              "width": 170,
+              "height": 180
+            },
+            "light": {
+              "x": 63.73,
+              "y": 97.97,
+              "width": 170,
+              "height": 180
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-top:nth-of-type(1) > div.immortal-content:nth-of-type(2)",
+            "dark": {
+              "x": 234.73,
+              "y": 84.77,
+              "width": 186,
+              "height": 172.2
+            },
+            "light": {
+              "x": 235.73,
+              "y": 82.97,
+              "width": 184,
+              "height": 172.2
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": -2,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-top:nth-of-type(1) > div.immortal-content:nth-of-type(2) > div.hero-crown:nth-of-type(1)",
+            "dark": {
+              "x": 234.73,
+              "y": 99.77,
+              "width": 186,
+              "height": 24
+            },
+            "light": {
+              "x": 235.73,
+              "y": 97.97,
+              "width": 184,
+              "height": 24
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": -2,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-top:nth-of-type(1) > div.immortal-content:nth-of-type(2) > div.hero-subtitle:nth-of-type(2)",
+            "dark": {
+              "x": 234.73,
+              "y": 129.77,
+              "width": 186,
+              "height": 25
+            },
+            "light": {
+              "x": 235.73,
+              "y": 127.97,
+              "width": 184,
+              "height": 25
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": -2,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-top:nth-of-type(1) > div.immortal-content:nth-of-type(2) > h2",
+            "dark": {
+              "x": 234.73,
+              "y": 157.77,
+              "width": 186,
+              "height": 99.2
+            },
+            "light": {
+              "x": 235.73,
+              "y": 155.97,
+              "width": 184,
+              "height": 99.2
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": -2,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-top:nth-of-type(1) > div.immortal-content:nth-of-type(2) > h2 > span",
+            "dark": {
+              "x": 234.73,
+              "y": 152.77,
+              "width": 172.13,
+              "height": 45
+            },
+            "light": {
+              "x": 235.73,
+              "y": 150.97,
+              "width": 172.13,
+              "height": 45
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-top:nth-of-type(1) > div.immortal-content:nth-of-type(2) > h2 > br",
+            "dark": {
+              "x": 406.86,
+              "y": 156.77,
+              "width": 0,
+              "height": 40
+            },
+            "light": {
+              "x": 407.86,
+              "y": 154.97,
+              "width": 0,
+              "height": 40
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.immortal-card:nth-of-type(1) > div.hero-line:nth-of-type(2)",
+            "dark": {
+              "x": 62.73,
+              "y": 280.77,
+              "width": 358,
+              "height": 32
+            },
+            "light": {
+              "x": 63.73,
+              "y": 278.97,
+              "width": 356,
+              "height": 32
+            },
+            "differences": {
+              "x": 1,
+              "y": -1.8,
+              "width": -2,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2)",
+            "dark": {
+              "x": 61.73,
+              "y": 342.77,
+              "width": 360,
+              "height": 389
+            },
+            "light": {
+              "x": 61.73,
+              "y": 341.97,
+              "width": 360,
+              "height": 384
+            },
+            "differences": {
+              "x": 0,
+              "y": -0.8,
+              "width": 0,
+              "height": -5
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(1)",
+            "dark": {
+              "x": 61.73,
+              "y": 342.77,
+              "width": 177.5,
+              "height": 192
+            },
+            "light": {
+              "x": 61.73,
+              "y": 353.97,
+              "width": 177.5,
+              "height": 164
+            },
+            "differences": {
+              "x": 0,
+              "y": 11.2,
+              "width": 0,
+              "height": -28
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(1) > img.feature-icon",
+            "dark": {
+              "x": 85.48,
+              "y": 356.77,
+              "width": 130,
+              "height": 120
+            },
+            "light": {
+              "x": 85.48,
+              "y": 353.97,
+              "width": 130,
+              "height": 120
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(1) > span",
+            "dark": {
+              "x": 84.64,
+              "y": 494.77,
+              "width": 131.69,
+              "height": 26
+            },
+            "light": {
+              "x": 84.64,
+              "y": 491.97,
+              "width": 131.69,
+              "height": 26
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(2)",
+            "dark": {
+              "x": 244.23,
+              "y": 342.77,
+              "width": 177.5,
+              "height": 192
+            },
+            "light": {
+              "x": 244.23,
+              "y": 353.97,
+              "width": 177.5,
+              "height": 164
+            },
+            "differences": {
+              "x": 0,
+              "y": 11.2,
+              "width": 0,
+              "height": -28
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(2) > img.feature-icon",
+            "dark": {
+              "x": 267.98,
+              "y": 356.77,
+              "width": 130,
+              "height": 120
+            },
+            "light": {
+              "x": 267.98,
+              "y": 353.97,
+              "width": 130,
+              "height": 120
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(2) > span",
+            "dark": {
+              "x": 281.73,
+              "y": 494.77,
+              "width": 102.5,
+              "height": 26
+            },
+            "light": {
+              "x": 281.73,
+              "y": 491.97,
+              "width": 102.5,
+              "height": 26
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(3)",
+            "dark": {
+              "x": 61.73,
+              "y": 539.77,
+              "width": 177.5,
+              "height": 192
+            },
+            "light": {
+              "x": 61.73,
+              "y": 549.97,
+              "width": 177.5,
+              "height": 164
+            },
+            "differences": {
+              "x": 0,
+              "y": 10.2,
+              "width": 0,
+              "height": -28
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(3) > img.feature-icon",
+            "dark": {
+              "x": 85.48,
+              "y": 553.77,
+              "width": 130,
+              "height": 120
+            },
+            "light": {
+              "x": 85.48,
+              "y": 549.97,
+              "width": 130,
+              "height": 120
+            },
+            "differences": {
+              "x": 0,
+              "y": -3.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(3) > span",
+            "dark": {
+              "x": 88.2,
+              "y": 691.77,
+              "width": 124.55,
+              "height": 26
+            },
+            "light": {
+              "x": 88.2,
+              "y": 687.97,
+              "width": 124.55,
+              "height": 26
+            },
+            "differences": {
+              "x": 0,
+              "y": -3.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(4)",
+            "dark": {
+              "x": 244.23,
+              "y": 539.77,
+              "width": 177.5,
+              "height": 192
+            },
+            "light": {
+              "x": 244.23,
+              "y": 549.97,
+              "width": 177.5,
+              "height": 164
+            },
+            "differences": {
+              "x": 0,
+              "y": 10.2,
+              "width": 0,
+              "height": -28
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(4) > img.feature-icon",
+            "dark": {
+              "x": 267.98,
+              "y": 553.77,
+              "width": 130,
+              "height": 120
+            },
+            "light": {
+              "x": 267.98,
+              "y": 549.97,
+              "width": 130,
+              "height": 120
+            },
+            "differences": {
+              "x": 0,
+              "y": -3.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.left-panel:nth-of-type(1) > div.feature-grid:nth-of-type(2) > div.feature-card:nth-of-type(4) > span",
+            "dark": {
+              "x": 305.31,
+              "y": 691.77,
+              "width": 55.34,
+              "height": 26
+            },
+            "light": {
+              "x": 305.31,
+              "y": 687.97,
+              "width": 55.34,
+              "height": 26
+            },
+            "differences": {
+              "x": 0,
+              "y": -3.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.center-panel:nth-of-type(2)",
+            "dark": {
+              "x": 451.73,
+              "y": 83.77,
+              "width": 428.52,
+              "height": 626
+            },
+            "light": {
+              "x": 451.73,
+              "y": 80.97,
+              "width": 428.52,
+              "height": 640
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 14
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.center-panel:nth-of-type(2) > div.avatar-container:nth-of-type(1)",
+            "dark": {
+              "x": 460.19,
+              "y": 83.77,
+              "width": 411.59,
+              "height": 545
+            },
+            "light": {
+              "x": 460.19,
+              "y": 80.97,
+              "width": 411.59,
+              "height": 540
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": -5
+            }
+          },
+          {
+            "selector": "img#avatarPreview",
+            "dark": {
+              "x": 460.19,
+              "y": 95.3,
+              "width": 411.59,
+              "height": 550
+            },
+            "light": {
+              "x": 460.19,
+              "y": 108.49,
+              "width": 411.59,
+              "height": 550
+            },
+            "differences": {
+              "x": 0,
+              "y": 13.19,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.center-panel:nth-of-type(2) > div.avatar-container:nth-of-type(1) > div.hologram-ring",
+            "dark": {
+              "x": 525.98,
+              "y": 578.77,
+              "width": 280,
+              "height": 50
+            },
+            "light": {
+              "x": 525.98,
+              "y": 570.97,
+              "width": 280,
+              "height": 50
+            },
+            "differences": {
+              "x": 0,
+              "y": -7.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.center-panel:nth-of-type(2) > div.avatar-note:nth-of-type(2)",
+            "dark": {
+              "x": 518.22,
+              "y": 688.77,
+              "width": 295.55,
+              "height": 21
+            },
+            "light": {
+              "x": 518.22,
+              "y": 699.97,
+              "width": 295.55,
+              "height": 21
+            },
+            "differences": {
+              "x": 0,
+              "y": 11.2,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.center-panel:nth-of-type(2) > div.avatar-note:nth-of-type(2) > b",
+            "dark": {
+              "x": 518.22,
+              "y": 688.77,
+              "width": 295.55,
+              "height": 21
+            },
+            "light": {
+              "x": 518.22,
+              "y": 699.97,
+              "width": 295.55,
+              "height": 21
+            },
+            "differences": {
+              "x": 0,
+              "y": 11.2,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.center-panel:nth-of-type(2) > div.avatar-note:nth-of-type(2) > b > center",
+            "dark": {
+              "x": 518.22,
+              "y": 688.77,
+              "width": 295.55,
+              "height": 21
+            },
+            "light": {
+              "x": 518.22,
+              "y": 699.97,
+              "width": 295.55,
+              "height": 21
+            },
+            "differences": {
+              "x": 0,
+              "y": 11.2,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.signup-right:nth-of-type(3)",
+            "dark": {
+              "x": 910.25,
+              "y": 83.77,
+              "width": 400,
+              "height": 620
+            },
+            "light": {
+              "x": 910.25,
+              "y": 80.97,
+              "width": 400,
+              "height": 620
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.signup-right:nth-of-type(3) > div.signup-card",
+            "dark": {
+              "x": 910.25,
+              "y": 83.77,
+              "width": 400,
+              "height": 620
+            },
+            "light": {
+              "x": 910.25,
+              "y": 80.97,
+              "width": 400,
+              "height": 620
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.signup-right:nth-of-type(3) > div.signup-card > h2",
+            "dark": {
+              "x": 939.25,
+              "y": 106.77,
+              "width": 342,
+              "height": 62
+            },
+            "light": {
+              "x": 939.25,
+              "y": 103.97,
+              "width": 342,
+              "height": 62
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm",
+            "dark": {
+              "x": 939.25,
+              "y": 174.77,
+              "width": 342,
+              "height": 461
+            },
+            "light": {
+              "x": 939.25,
+              "y": 171.97,
+              "width": 342,
+              "height": 461
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group:nth-of-type(1)",
+            "dark": {
+              "x": 939.25,
+              "y": 174.77,
+              "width": 342,
+              "height": 48
+            },
+            "light": {
+              "x": 939.25,
+              "y": 171.97,
+              "width": 342,
+              "height": 48
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "input#username",
+            "dark": {
+              "x": 939.25,
+              "y": 174.77,
+              "width": 342,
+              "height": 48
+            },
+            "light": {
+              "x": 939.25,
+              "y": 171.97,
+              "width": 342,
+              "height": 48
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group:nth-of-type(1) > label",
+            "dark": {
+              "x": 939.25,
+              "y": 192.77,
+              "width": 82.5,
+              "height": 25
+            },
+            "light": {
+              "x": 939.25,
+              "y": 189.97,
+              "width": 82.5,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group:nth-of-type(2)",
+            "dark": {
+              "x": 939.25,
+              "y": 250.77,
+              "width": 342,
+              "height": 48
+            },
+            "light": {
+              "x": 939.25,
+              "y": 247.97,
+              "width": 342,
+              "height": 48
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "input#email",
+            "dark": {
+              "x": 939.25,
+              "y": 250.77,
+              "width": 342,
+              "height": 48
+            },
+            "light": {
+              "x": 939.25,
+              "y": 247.97,
+              "width": 342,
+              "height": 48
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group:nth-of-type(2) > label",
+            "dark": {
+              "x": 939.25,
+              "y": 268.77,
+              "width": 112.66,
+              "height": 25
+            },
+            "light": {
+              "x": 939.25,
+              "y": 265.97,
+              "width": 112.66,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group.password-wrapper:nth-of-type(3)",
+            "dark": {
+              "x": 939.25,
+              "y": 326.77,
+              "width": 342,
+              "height": 48
+            },
+            "light": {
+              "x": 939.25,
+              "y": 323.97,
+              "width": 342,
+              "height": 48
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "input#password",
+            "dark": {
+              "x": 939.25,
+              "y": 326.77,
+              "width": 342,
+              "height": 48
+            },
+            "light": {
+              "x": 939.25,
+              "y": 323.97,
+              "width": 342,
+              "height": 48
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group.password-wrapper:nth-of-type(3) > label",
+            "dark": {
+              "x": 939.25,
+              "y": 344.77,
+              "width": 76.94,
+              "height": 25
+            },
+            "light": {
+              "x": 939.25,
+              "y": 341.97,
+              "width": 76.94,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group.password-wrapper:nth-of-type(3) > button.password-toggle",
+            "dark": {
+              "x": 1247,
+              "y": 341.77,
+              "width": 20.25,
+              "height": 18
+            },
+            "light": {
+              "x": 1247,
+              "y": 338.97,
+              "width": 20.25,
+              "height": 18
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group.password-wrapper:nth-of-type(3) > button.password-toggle > i.fa-regular.fa-eye",
+            "dark": {
+              "x": 1247,
+              "y": 341.77,
+              "width": 20.25,
+              "height": 18
+            },
+            "light": {
+              "x": 1247,
+              "y": 338.97,
+              "width": 20.25,
+              "height": 18
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group.password-wrapper:nth-of-type(4)",
+            "dark": {
+              "x": 939.25,
+              "y": 402.77,
+              "width": 342,
+              "height": 48
+            },
+            "light": {
+              "x": 939.25,
+              "y": 399.97,
+              "width": 342,
+              "height": 48
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "input#confirmPassword",
+            "dark": {
+              "x": 939.25,
+              "y": 402.77,
+              "width": 342,
+              "height": 48
+            },
+            "light": {
+              "x": 939.25,
+              "y": 399.97,
+              "width": 342,
+              "height": 48
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group.password-wrapper:nth-of-type(4) > label",
+            "dark": {
+              "x": 939.25,
+              "y": 420.77,
+              "width": 145.69,
+              "height": 25
+            },
+            "light": {
+              "x": 939.25,
+              "y": 417.97,
+              "width": 145.69,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group.password-wrapper:nth-of-type(4) > button.password-toggle",
+            "dark": {
+              "x": 1247,
+              "y": 417.77,
+              "width": 20.25,
+              "height": 18
+            },
+            "light": {
+              "x": 1247,
+              "y": 414.97,
+              "width": 20.25,
+              "height": 18
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.input-group.password-wrapper:nth-of-type(4) > button.password-toggle > i.fa-regular.fa-eye",
+            "dark": {
+              "x": 1247,
+              "y": 417.77,
+              "width": 20.25,
+              "height": 18
+            },
+            "light": {
+              "x": 1247,
+              "y": 414.97,
+              "width": 20.25,
+              "height": 18
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > button.signup-btn",
+            "dark": {
+              "x": 939.25,
+              "y": 478.77,
+              "width": 342,
+              "height": 57
+            },
+            "light": {
+              "x": 939.25,
+              "y": 475.97,
+              "width": 342,
+              "height": 57
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.social-divider:nth-of-type(5)",
+            "dark": {
+              "x": 939.25,
+              "y": 553.77,
+              "width": 342,
+              "height": 20
+            },
+            "light": {
+              "x": 939.25,
+              "y": 550.97,
+              "width": 342,
+              "height": 20
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.social-divider:nth-of-type(5) > span",
+            "dark": {
+              "x": 1058.16,
+              "y": 553.77,
+              "width": 104.19,
+              "height": 20
+            },
+            "light": {
+              "x": 1058.16,
+              "y": 550.97,
+              "width": 104.19,
+              "height": 20
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.social-login:nth-of-type(6)",
+            "dark": {
+              "x": 939.25,
+              "y": 591.77,
+              "width": 342,
+              "height": 44
+            },
+            "light": {
+              "x": 939.25,
+              "y": 588.97,
+              "width": 342,
+              "height": 44
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.social-login:nth-of-type(6) > a.social-btn:nth-of-type(1)",
+            "dark": {
+              "x": 1060.25,
+              "y": 591.77,
+              "width": 44,
+              "height": 44
+            },
+            "light": {
+              "x": 1060.25,
+              "y": 588.97,
+              "width": 44,
+              "height": 44
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.social-login:nth-of-type(6) > a.social-btn:nth-of-type(1) > img",
+            "dark": {
+              "x": 1072.25,
+              "y": 603.77,
+              "width": 20,
+              "height": 20
+            },
+            "light": {
+              "x": 1072.25,
+              "y": 600.97,
+              "width": 20,
+              "height": 20
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.social-login:nth-of-type(6) > a.social-btn:nth-of-type(2)",
+            "dark": {
+              "x": 1116.25,
+              "y": 591.77,
+              "width": 44,
+              "height": 44
+            },
+            "light": {
+              "x": 1116.25,
+              "y": 588.97,
+              "width": 44,
+              "height": 44
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "form#signupForm > div.social-login:nth-of-type(6) > a.social-btn:nth-of-type(2) > img.github-icon",
+            "dark": {
+              "x": 1128.25,
+              "y": 603.77,
+              "width": 20,
+              "height": 20
+            },
+            "light": {
+              "x": 1128.25,
+              "y": 600.97,
+              "width": 20,
+              "height": 20
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.signup-right:nth-of-type(3) > div.signup-card > div.bottom-text",
+            "dark": {
+              "x": 939.25,
+              "y": 659.77,
+              "width": 342,
+              "height": 21
+            },
+            "light": {
+              "x": 939.25,
+              "y": 656.97,
+              "width": 342,
+              "height": 21
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > main.signup-wrapper > section.signup-right:nth-of-type(3) > div.signup-card > div.bottom-text > a",
+            "dark": {
+              "x": 1185.09,
+              "y": 659.77,
+              "width": 38,
+              "height": 20
+            },
+            "light": {
+              "x": 1185.09,
+              "y": 656.97,
+              "width": 38,
+              "height": 20
+            },
+            "differences": {
+              "x": 0,
+              "y": -2.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > footer",
+            "dark": {
+              "x": 0,
+              "y": 739.77,
+              "width": 1372,
+              "height": 31
+            },
+            "light": {
+              "x": 0,
+              "y": 738.97,
+              "width": 1372,
+              "height": 33
+            },
+            "differences": {
+              "x": 0,
+              "y": -0.8,
+              "width": 0,
+              "height": 2
+            }
+          },
+          {
+            "selector": "html > body > footer > p",
+            "dark": {
+              "x": 0,
+              "y": 739.77,
+              "width": 1372,
+              "height": 21
+            },
+            "light": {
+              "x": 0,
+              "y": 738.97,
+              "width": 1372,
+              "height": 21
+            },
+            "differences": {
+              "x": 0,
+              "y": -0.8,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#signupHudPopup",
+            "dark": {
+              "x": 536,
+              "y": 45,
+              "width": 300,
+              "height": 72
+            },
+            "light": {
+              "x": 536,
+              "y": 45,
+              "width": 300,
+              "height": 72
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#signupHudPopup > div.signup-hud-icon:nth-of-type(1)",
+            "dark": {
+              "x": 553,
+              "y": 62,
+              "width": 36,
+              "height": 36
+            },
+            "light": {
+              "x": 553,
+              "y": 62,
+              "width": 36,
+              "height": 36
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#signupHudPopup > div.signup-hud-icon:nth-of-type(1) > span",
+            "dark": {
+              "x": 566.48,
+              "y": 68.5,
+              "width": 9.03,
+              "height": 23
+            },
+            "light": {
+              "x": 566.48,
+              "y": 68.5,
+              "width": 9.03,
+              "height": 23
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#signupHudPopup > div.signup-hud-content:nth-of-type(2)",
+            "dark": {
+              "x": 603,
+              "y": 72,
+              "width": 158.92,
+              "height": 16
+            },
+            "light": {
+              "x": 603,
+              "y": 72,
+              "width": 158.92,
+              "height": 16
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#signupHudPopup > div.signup-hud-content:nth-of-type(2) > div.signup-hud-title:nth-of-type(1)",
+            "dark": {
+              "x": 603,
+              "y": 72,
+              "width": 158.92,
+              "height": 12
+            },
+            "light": {
+              "x": 603,
+              "y": 72,
+              "width": 158.92,
+              "height": 12
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#signupHudMessage",
+            "dark": {
+              "x": 603,
+              "y": 88,
+              "width": 158.92,
+              "height": 0
+            },
+            "light": {
+              "x": 603,
+              "y": 88,
+              "width": 158.92,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "button#signupHudClose",
+            "dark": {
+              "x": 800,
+              "y": 54,
+              "width": 25,
+              "height": 25
+            },
+            "light": {
+              "x": 800,
+              "y": 54,
+              "width": 25,
+              "height": 25
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#signupHudPopup > div.signup-hud-progress:nth-of-type(3)",
+            "dark": {
+              "x": 537,
+              "y": 113,
+              "width": 298,
+              "height": 3
+            },
+            "light": {
+              "x": 537,
+              "y": 113,
+              "width": 298,
+              "height": 3
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "div#signupHudPopup > div.signup-hud-progress:nth-of-type(3) > span",
+            "dark": {
+              "x": 537,
+              "y": 113,
+              "width": 298,
+              "height": 3
+            },
+            "light": {
+              "x": 537,
+              "y": 113,
+              "width": 298,
+              "height": 3
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > script:nth-of-type(1)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          },
+          {
+            "selector": "html > body > script:nth-of-type(2)",
+            "dark": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "light": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "differences": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
