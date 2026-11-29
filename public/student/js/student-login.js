@@ -63,13 +63,9 @@ if (params.get("error") === "email_exists") {
 
 if (params.get("error") === "register_required") {
 
-    if (errorBox) {
-        errorBox.textContent =
-            "This account is not registered yet. Please sign up first.";
-
-        errorBox.style.display = "block";
-        errorBox.classList.add("show");
-    }
+    showError(
+        "This account is not registered yet. Please sign up first."
+    );
 
     window.history.replaceState(
         {},
