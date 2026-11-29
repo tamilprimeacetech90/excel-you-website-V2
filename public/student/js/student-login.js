@@ -57,22 +57,7 @@ if (params.get("error") === "email_exists") {
     );
 }
 
-// =========================
-// ACCOUNT NOT REGISTERED ERROR
-// =========================
 
-if (params.get("error") === "register_required") {
-
-    showError(
-        "This account is not registered yet. Please sign up first."
-    );
-
-    window.history.replaceState(
-        {},
-        document.title,
-        "/student-login.html"
-    );
-}
 // =========================
 // AUTO REDIRECT
 // =========================
@@ -104,7 +89,28 @@ if (!hasError) {
 // ERROR NOTIFICATION
 // =========================
 
+// =========================
+// ERROR TIMEOUT
+// =========================
+
 let errorTimeout;
+
+// =========================
+// ACCOUNT NOT REGISTERED ERROR
+// =========================
+
+if (params.get("error") === "register_required") {
+
+    showError(
+        "This account is not registered yet. Please sign up first."
+    );
+
+    window.history.replaceState(
+        {},
+        document.title,
+        "/student-login.html"
+    );
+}
 
 function showError(message) {
 
