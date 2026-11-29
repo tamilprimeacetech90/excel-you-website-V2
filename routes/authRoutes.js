@@ -12,11 +12,19 @@ const router = express.Router();
 
 router.get(
 "/google",
-(req,res,next)=>{
+(req, res, next) => {
 
-    req.session.authMode="login";
+    req.session.authMode = "login";
 
-    next();
+    req.session.save(err => {
+
+        if (err) {
+            return next(err);
+        }
+
+        next();
+
+    });
 
 },
 passport.authenticate("google",{
@@ -137,15 +145,21 @@ router.get(
 
 router.get(
     "/github",
-    (req, res, next) => {
+  (req, res, next) => {
 
-        req.session.authMode = "login";
+    req.session.authMode = "login";
 
-        console.log("SET AUTH MODE:", req.session.authMode);
+    req.session.save(err => {
+
+        if (err) {
+            return next(err);
+        }
 
         next();
 
-    },
+    });
+
+},
     passport.authenticate("github", {
         scope: ["user:email"]
     })
