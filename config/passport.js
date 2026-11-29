@@ -142,9 +142,10 @@ if (req.session.authMode === "login") {
   )
 );
 
-// ======================
-// GITHUB LOGIN
-// ======================
+
+ // ======================
+ // GITHUB LOGIN
+ // ======================
 
 passport.use(
   new GitHubStrategy(
@@ -152,98 +153,144 @@ passport.use(
       clientID: process.env.GITHUB_CLIENT_ID,
       clientSecret: process.env.GITHUB_CLIENT_SECRET,
       callbackURL: process.env.GITHUB_CALLBACK_URL,
-      passReqToCallback: true
+      passReqToCallback: true,
+      scope: ["user:email"]
     },
 
-async (req, accessToken, refreshToken, profile, done) => {
+    async (req, accessToken, refreshToken, profile, done) => {
       try {
 
-console.log("NEW GITHUB USER CREATED");
+        console.log("========== GITHUB AUTH ==========");
+        console.log("AUTH MODE:", req.session.authMode);
 
-        const email =
-          profile.emails?.length
-            ? profile.emails[0].value
-            : `${profile.username}@github.com`;
+        // Retrieve GitHub email addresses
+        const response = await fetch(
+          "https://api.github.com/user/emails",
+          {
+            headers: {
+              Authorization: `Bearer ${accessToken}`,
+              Accept: "application/vnd.github+json"
+            }
+          }
+        );
 
-let user = await Student.findOne({
-    githubId: profile.id
-});
-
-if (user) {
-
-    if (req.session.authMode === "signup") {
-
-        console.log("SIGNUP -> GITHUB ACCOUNT ALREADY EXISTS");
-
-        return done(null, false, {
-            message: "EMAIL_EXISTS"
-        });
-
-    }
-
-    console.log("LOGIN -> GITHUB USER EXISTS");
-
-    return done(null, user);
-}
-
-user = await Student.findOne({
-    email
-});
-
-if (user) {
-
-    if (req.session.authMode === "login") {
-
-        if (!user.githubId) {
-
-            user.githubId = profile.id;
-            user.provider = "github";
-
-            await user.save();
+        if (!response.ok) {
+          throw new Error("Failed to retrieve GitHub emails");
         }
 
-        return done(null, user);
-    }
+        const githubEmails = await response.json();
 
-    if (req.session.authMode === "signup") {
+        // Select verified primary email
+        const primaryEmail = githubEmails.find(
+          email => email.primary && email.verified
+        );
 
-        return done(null, false, {
-            message: "EMAIL_EXISTS"
+        // If primary is unavailable, select another verified email
+        const verifiedEmail = primaryEmail ||
+          githubEmails.find(email => email.verified);
+
+        const email = verifiedEmail?.email || "";
+
+        console.log("GITHUB VERIFIED EMAIL:", email);
+
+        // Prevent authentication if verified email is unavailable
+        if (!email) {
+
+          console.log("GITHUB -> VERIFIED EMAIL NOT AVAILABLE");
+
+          return done(null, false, {
+            message: "EMAIL_UNAVAILABLE"
+          });
+
+        }
+
+        // Existing GitHub account
+        let user = await Student.findOne({
+          githubId: profile.id
         });
-    }
-}
 
-// NEW: Prevent account creation from the GitHub Login page
-if (req.session.authMode === "login") {
+        if (user) {
 
-    console.log("LOGIN -> GITHUB ACCOUNT NOT REGISTERED");
+          if (req.session.authMode === "signup") {
 
-    return done(null, false, {
-        message: "REGISTER_REQUIRED"
-    });
+            console.log("SIGNUP -> GITHUB ACCOUNT ALREADY EXISTS");
 
-}
+            return done(null, false, {
+              message: "EMAIL_EXISTS"
+            });
 
-// Create new user
-const newUser = await Student.create({
+          }
 
-    username: profile.username || profile.displayName,
+          console.log("LOGIN -> GITHUB USER EXISTS");
 
-    email,
+          return done(null, user);
+        }
 
-    password: "GITHUB_AUTH",
+        // Existing email account
+        user = await Student.findOne({
+          email
+        });
 
-    githubId: profile.id,
+        if (user) {
 
-    provider: "github",
+          if (req.session.authMode === "login") {
 
-    rank: "Beginner",
+            console.log("LOGIN -> EXISTING EMAIL");
 
-    xp: 0
+            if (!user.githubId) {
 
-});
+              user.githubId = profile.id;
+              user.provider = "github";
 
-return done(null, newUser);
+              await user.save();
+            }
+
+            return done(null, user);
+          }
+
+          if (req.session.authMode === "signup") {
+
+            console.log("SIGNUP -> EMAIL ALREADY EXISTS");
+
+            return done(null, false, {
+              message: "EMAIL_EXISTS"
+            });
+          }
+        }
+
+        // Prevent account creation from the GitHub Login page
+        if (req.session.authMode === "login") {
+
+          console.log("LOGIN -> GITHUB ACCOUNT NOT REGISTERED");
+
+          return done(null, false, {
+            message: "REGISTER_REQUIRED"
+          });
+
+        }
+
+        // Create new user
+        const newUser = await Student.create({
+
+          username: profile.username || profile.displayName,
+
+          email,
+
+          password: "GITHUB_AUTH",
+
+          githubId: profile.id,
+
+          provider: "github",
+
+          rank: "Beginner",
+
+          xp: 0
+
+        });
+
+        console.log("NEW GITHUB USER CREATED");
+
+        return done(null, newUser);
 
       }
       catch (error) {
