@@ -1,3 +1,4 @@
+
 const passport = require("passport");
 const GoogleStrategy = require("passport-google-oauth20").Strategy;
 const GitHubStrategy = require("passport-github2").Strategy;
@@ -90,6 +91,17 @@ if (user) {
         );
 
     }
+
+}
+
+// NEW: Prevent account creation from the Google Login page
+if (req.session.authMode === "login") {
+
+    console.log("LOGIN -> GOOGLE ACCOUNT NOT REGISTERED");
+
+    return done(null, false, {
+        message: "REGISTER_REQUIRED"
+    });
 
 }
 
@@ -199,6 +211,17 @@ if (user) {
             message: "EMAIL_EXISTS"
         });
     }
+}
+
+// NEW: Prevent account creation from the GitHub Login page
+if (req.session.authMode === "login") {
+
+    console.log("LOGIN -> GITHUB ACCOUNT NOT REGISTERED");
+
+    return done(null, false, {
+        message: "REGISTER_REQUIRED"
+    });
+
 }
 
 // Create new user
