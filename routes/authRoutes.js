@@ -52,9 +52,9 @@ router.get(
                     );
                 }
 
-                if (!user) {
-                    return res.redirect("/student-login.html");
-                }
+               if (!user) {
+    return res.redirect("/student-login.html?error=register_required");
+}
 
                 req.login(user, err => {
 
@@ -187,13 +187,9 @@ router.get(
 
                 }
 
-                if (!user) {
-
-                    return res.redirect(
-                        "/student-login.html"
-                    );
-
-                }
+              if (!user) {
+    return res.redirect("/student-login.html?error=register_required");
+}
 
                 req.login(user, err => {
 

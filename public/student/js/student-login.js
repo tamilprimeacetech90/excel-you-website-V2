@@ -56,6 +56,27 @@ if (params.get("error") === "email_exists") {
         "/student-login.html"
     );
 }
+
+// =========================
+// ACCOUNT NOT REGISTERED ERROR
+// =========================
+
+if (params.get("error") === "register_required") {
+
+    if (errorBox) {
+        errorBox.textContent =
+            "This account is not registered yet. Please sign up first.";
+
+        errorBox.style.display = "block";
+        errorBox.classList.add("show");
+    }
+
+    window.history.replaceState(
+        {},
+        document.title,
+        "/student-login.html"
+    );
+}
 // =========================
 // AUTO REDIRECT
 // =========================
